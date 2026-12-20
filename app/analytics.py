@@ -588,21 +588,27 @@ def generate_market_insights(products: List[Dict[str, Any]]) -> Dict[str, Any]:
     whey_items = [p for p in valid if p.get("category") == "whey"]
     casein_items = [p for p in valid if p.get("category") == "casein"]
     isolate_items = [p for p in valid if p.get("category") == "isolate"]
+    eaa_items = [p for p in valid if p.get("category") == "eaa"]
 
     # Filtrar productos para potes reales y eliminar valores extremos atípicos (> 120 CLP/g)
     whey_clean = [p for p in whey_items if (p.get("cost_per_gram_clp") or 0) <= 120.0]
     casein_clean = [p for p in casein_items if (p.get("cost_per_gram_clp") or 0) <= 120.0]
     iso_clean = [p for p in isolate_items if (p.get("cost_per_gram_clp") or 0) <= 140.0]
+    eaa_clean = [p for p in eaa_items if (p.get("cost_per_gram_clp") or 0) <= 180.0]
 
     avg_whey_cost = round(sum(p["cost_per_gram_clp"] for p in whey_clean) / len(whe_list), 2) if (whe_list := whey_clean or whey_items) else 0
     avg_casein_cost = round(sum(p["cost_per_gram_clp"] for p in casein_clean) / len(cas_list), 2) if (cas_list := casein_clean or casein_items) else 0
     avg_iso_cost = round(sum(p["cost_per_gram_clp"] for p in iso_clean) / len(iso_list), 2) if (iso_list := iso_clean or isolate_items) else 0
+    avg_eaa_cost = round(sum(p["cost_per_gram_clp"] for p in eaa_clean) / len(eaa_list), 2) if (eaa_list := eaa_clean or eaa_items) else 0
 
     trusted_whey = [p for p in whey_items if get_brand_trust_data(p["title"])["tier"] in ["Tier S", "Tier A", "Tier B"]]
     best_whey = min(trusted_whey, key=lambda x: x["cost_per_gram_clp"]) if trusted_whey else (min(whey_items, key=lambda x: x["cost_per_gram_clp"]) if whey_items else None)
 
     trusted_casein = [p for p in casein_items if get_brand_trust_data(p["title"])["tier"] in ["Tier S", "Tier A", "Tier B"]]
     best_casein = min(trusted_casein, key=lambda x: x["cost_per_gram_clp"]) if trusted_casein else (min(casein_items, key=lambda x: x["cost_per_gram_clp"]) if casein_items else None)
+
+    trusted_eaa = [p for p in eaa_items if get_brand_trust_data(p["title"])["tier"] in ["Tier S", "Tier A", "Tier B"]]
+    best_eaa = min(trusted_eaa, key=lambda x: x["cost_per_gram_clp"]) if trusted_eaa else (min(eaa_items, key=lambda x: x["cost_per_gram_clp"]) if eaa_items else None)
 
     tier_counts = {"Tier S": 0, "Tier A": 0, "Tier B": 0, "Tier C": 0}
     for p in valid:
@@ -623,10 +629,12 @@ def generate_market_insights(products: List[Dict[str, Any]]) -> Dict[str, Any]:
             "whey": avg_whey_cost,
             "casein": avg_casein_cost,
             "isolate": avg_iso_cost,
+            "eaa": avg_eaa_cost,
         },
         "best_picks": {
             "whey": best_whey,
             "casein": best_casein,
+            "eaa": best_eaa,
         },
         "tier_counts": tier_counts,
         "casein_premium_pct": diff_pct,

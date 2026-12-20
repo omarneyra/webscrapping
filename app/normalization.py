@@ -36,12 +36,12 @@ def is_valid_powder_supplement(title: str) -> bool:
     return True
 
 
-def extract_weight_grams(title: str) -> Optional[float]:
+def extract_weight_grams(title: str, min_grams: float = 350.0) -> Optional[float]:
     """
     Extrae el peso total del envase en gramos a partir del título o descripción.
     Soporta patrones en lbs, libras, kg, kilos y gramos (g/gr/grs).
     Maneja separadores de miles chilenos como '2.350 g' -> 2350 gramos.
-    Filtra porciones individuales o sachets (< 350g) para no distorsionar el costo de potes.
+    Filtra porciones individuales o sachets (< min_grams) para no distorsionar el costo de potes.
     """
     if not title:
         return None
@@ -62,20 +62,20 @@ def extract_weight_grams(title: str) -> Optional[float]:
     if match_lbs:
         val = float(match_lbs.group(1))
         grams = round(val * LBS_TO_GRAMS, 1)
-        return grams if grams >= 350 else None
+        return grams if grams >= min_grams else None
 
     # Buscar kilogramos: ej. "2.27 kg", "2kg", "2 kilos"
     match_kg = re.search(r"(\d+(?:\.\d+)?)\s*(?:kg|kilos?)\b", text_dec)
     if match_kg:
         val = float(match_kg.group(1))
         grams = round(val * KG_TO_GRAMS, 1)
-        return grams if grams >= 350 else None
+        return grams if grams >= min_grams else None
 
     # Buscar gramos estándar: ej. "908g", "908 g", "1000 grs"
     match_g = re.search(r"(\d{3,5})\s*(?:g|gr|grs|gramos)\b", text_dec)
     if match_g:
         val = float(match_g.group(1))
-        return round(val, 1) if val >= 350 else None
+        return round(val, 1) if val >= min_grams else None
 
     return None
 
@@ -106,9 +106,11 @@ def calculate_discount(original_price: Optional[float], current_price: float) ->
 
 def detect_protein_category(text: str) -> str:
     """
-    Determina si el producto es caseína, whey isolate o whey concentrado/blend.
+    Determina si el producto es caseína, whey isolate, whey concentrado/blend o EAA.
     """
     lower = text.lower()
+    if re.search(r"\beaa\b", lower) or "essential amino" in lower or "aminoacidos esenciales" in lower or "aminoácidos esenciales" in lower:
+        return "eaa"
     if "casein" in lower or "caseina" in lower or "micellar" in lower or "micelar" in lower:
         return "casein"
     if "isolate" in lower or "iso " in lower or "iso100" in lower or "isopure" in lower:
@@ -149,7 +151,8 @@ def normalize_product_record(
     Crea un registro de producto completamente normalizado y validado.
     """
     resolved_category = category or detect_protein_category(title)
-    resolved_weight = weight_g if weight_g is not None else extract_weight_grams(title)
+    min_g = 200.0 if resolved_category == "eaa" else 350.0
+    resolved_weight = weight_g if weight_g is not None else extract_weight_grams(title, min_grams=min_g)
 
     net_protein = None
     cost_per_g = None

@@ -31,6 +31,8 @@ class TestNormalization(unittest.TestCase):
         self.assertEqual(detect_protein_category("Gold Standard 100% Casein"), "casein")
         self.assertEqual(detect_protein_category("Dymatize ISO 100"), "isolate")
         self.assertEqual(detect_protein_category("Mutant Whey 5 lbs"), "whey")
+        self.assertEqual(detect_protein_category("Mutant GEAAR EAA 378g"), "eaa")
+        self.assertEqual(detect_protein_category("OstroVit Essential Amino Acids 300g"), "eaa")
         self.assertEqual(detect_protein_category("Creatina Monohidratada"), "default")
 
     def test_is_valid_powder_supplement(self):

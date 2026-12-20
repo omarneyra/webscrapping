@@ -21,6 +21,7 @@ SEARCH_QUERIES = [
     "isolate",
     "iso 100",
     "mutant whey",
+    "eaa",
 ]
 
 # Directorio de tiendas chilenas y sus adaptadores
@@ -109,6 +110,7 @@ PROTEIN_PURITY_RATIOS = {
     "isolate": 0.86,
     "whey": 0.73,
     "casein": 0.76,
+    "eaa": 0.75,
     "default": 0.73,
 }
 
@@ -116,4 +118,5 @@ MARKET_BENCHMARKS = {
     "whey": {"exceptional": 35.0, "good": 45.0, "regular": 55.0, "overpriced": 65.0},
     "isolate": {"exceptional": 45.0, "good": 52.0, "regular": 60.0, "overpriced": 70.0},
     "casein": {"exceptional": 48.0, "good": 58.0, "regular": 65.0, "overpriced": 75.0},
+    "eaa": {"exceptional": 45.0, "good": 60.0, "regular": 75.0, "overpriced": 90.0},
 }
