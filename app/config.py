@@ -100,6 +100,16 @@ STORES_CATALOG = [
             "/product-category/productos/tipo-de-proteina/whey-isolate/",
         ],
     },
+    {
+        "name": "OneNutrition",
+        "type": "shopify",
+        "url": "https://onenutrition.cl",
+    },
+    {
+        "name": "Byon",
+        "type": "shopify",
+        "url": "https://byon.cl",
+    },
 ]
 
 # Conversión y ratios de pureza

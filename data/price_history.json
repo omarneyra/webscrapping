@@ -2302,6 +2302,10 @@
       {
         "timestamp": "2026-11-26 21:35:30",
         "price": 32990.0
+      },
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 39990.0
       }
     ]
   },
@@ -7504,6 +7508,536 @@
       {
         "timestamp": "2026-12-20 09:23:18",
         "price": 63090.0
+      }
+    ]
+  },
+  "All Nutrition::glucerna (850 gr)": {
+    "initial_price": 33790.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 33790.0
+      }
+    ]
+  },
+  "MixGreen::espesante de alimentos, sabor neutro, 300 g": {
+    "initial_price": 6990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 6990.0
+      }
+    ]
+  },
+  "MixGreen::bcaa 12000 polvo, aminoácidos, 457 gr, fruit punch": {
+    "initial_price": 30890.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 30890.0
+      }
+    ]
+  },
+  "GlobalNutrition::biotech usa hydro whey zero 1.816 kg | proteína whey hidrolizada 82 servicios": {
+    "initial_price": 109990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 109990.0
+      }
+    ]
+  },
+  "OneNutrition::gold standard 100% whey (5lb) optimum nutrition": {
+    "initial_price": 96990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 96990.0
+      }
+    ]
+  },
+  "OneNutrition::prostar 100% whey (5.2 lb) ultimate nutrition + cafeína mutant 240 tabletas": {
+    "initial_price": 94990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 94990.0
+      }
+    ]
+  },
+  "OneNutrition::whey (5 lb) mutant": {
+    "initial_price": 62990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 62990.0
+      }
+    ]
+  },
+  "OneNutrition::nitro tech whey gold 5lb muscletech": {
+    "initial_price": 79990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 79990.0
+      }
+    ]
+  },
+  "OneNutrition::elite whey 2lb dymatize": {
+    "initial_price": 42990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 42990.0
+      }
+    ]
+  },
+  "OneNutrition::caseina (5lb!) micellar biotechusa": {
+    "initial_price": 93990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 93990.0
+      }
+    ]
+  },
+  "OneNutrition::syntha-6 (5lb) bsn": {
+    "initial_price": 64990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 64990.0
+      }
+    ]
+  },
+  "OneNutrition::100% whey protein isolate gold standard (5 lb) optimum nutrition": {
+    "initial_price": 139990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 139990.0
+      }
+    ]
+  },
+  "OneNutrition::gold standard 310 gr optimum nutrition": {
+    "initial_price": 24990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 24990.0
+      }
+    ]
+  },
+  "OneNutrition::iso 100 clear dymatize": {
+    "initial_price": 54990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 54990.0
+      }
+    ]
+  },
+  "OneNutrition::100% isolate protein (700 gr) strive": {
+    "initial_price": 54990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 54990.0
+      }
+    ]
+  },
+  "OneNutrition::iso hd 90 cfm (4.4 lb) amix": {
+    "initial_price": 104990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 104990.0
+      }
+    ]
+  },
+  "OneNutrition::100% pure whey natural 1 kg biotech": {
+    "initial_price": 49990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 49990.0
+      }
+    ]
+  },
+  "OneNutrition::amino 2222, aminoácidos (160 tabs) - original": {
+    "initial_price": 29990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 29990.0
+      }
+    ]
+  },
+  "OneNutrition::bcaa 12.000 (457 gr) ultimate nutrition": {
+    "initial_price": 36990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 36990.0
+      }
+    ]
+  },
+  "OneNutrition::beta alanina (205 gr) usn": {
+    "initial_price": 9990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 9990.0
+      }
+    ]
+  },
+  "OneNutrition::platinium 100% glutamine (300 gr) muscletech": {
+    "initial_price": 21990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 21990.0
+      }
+    ]
+  },
+  "OneNutrition::citrulina (180 gr) dragon pharma": {
+    "initial_price": 29990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 29990.0
+      }
+    ]
+  },
+  "Byon::iso 100 dymatize proteína hidrolizada y aislada": {
+    "initial_price": 138990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 138990.0
+      }
+    ]
+  },
+  "Byon::gold standard 100% whey protein 5 lbs": {
+    "initial_price": 103990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 103990.0
+      }
+    ]
+  },
+  "Byon::100% whey protein gold standard 2 lbs": {
+    "initial_price": 63990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 63990.0
+      }
+    ]
+  },
+  "Byon::100% pure whey protein 5 lbs": {
+    "initial_price": 92990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 92990.0
+      }
+    ]
+  },
+  "Byon::prostar whey protein 5 lbs": {
+    "initial_price": 102990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 102990.0
+      }
+    ]
+  },
+  "Byon::gold standar 100% isolate 5 lbs": {
+    "initial_price": 135990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 135990.0
+      }
+    ]
+  },
+  "Byon::whey 5 lbs gourmet mutant": {
+    "initial_price": 64990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 64990.0
+      }
+    ]
+  },
+  "Byon::iso 100 1,4 lbs - versión limitada dunkin": {
+    "initial_price": 57990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 57990.0
+      }
+    ]
+  },
+  "Byon::prostar whey protein 2lbs ultimate nutrition": {
+    "initial_price": 62990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 62990.0
+      }
+    ]
+  },
+  "Byon::100% whey protein 5 lbs - nutrex original": {
+    "initial_price": 70990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 70990.0
+      }
+    ]
+  },
+  "Byon::syntha 6 whey protein 5 lbs": {
+    "initial_price": 71990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 71990.0
+      }
+    ]
+  },
+  "Byon::iso 100 5 lbs - versión limitada dunkin": {
+    "initial_price": 159990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 159990.0
+      }
+    ]
+  },
+  "Byon::pack gold standard": {
+    "initial_price": 126990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 126990.0
+      }
+    ]
+  },
+  "Byon::pack gold standard 2.0 creapure on": {
+    "initial_price": 128990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 128990.0
+      }
+    ]
+  },
+  "Byon::pack gold standard 2lb strong and power": {
+    "initial_price": 87990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 87990.0
+      }
+    ]
+  },
+  "Byon::isofit 5lbs, proteina isolate": {
+    "initial_price": 113990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 113990.0
+      }
+    ]
+  },
+  "Byon::metapure whey protein isolate zero carb 4,4 lbs": {
+    "initial_price": 104990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 104990.0
+      }
+    ]
+  },
+  "Byon::isopure zero carb protein 4.5 lb": {
+    "initial_price": 126990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 126990.0
+      }
+    ]
+  },
+  "Byon::isopure zero carb protein 3 lb": {
+    "initial_price": 94990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 94990.0
+      }
+    ]
+  },
+  "Byon::pack iso100": {
+    "initial_price": 147990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 147990.0
+      }
+    ]
+  },
+  "Byon::pack iso 100 fit": {
+    "initial_price": 154990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 154990.0
+      }
+    ]
+  },
+  "Byon::eaa + hidratación 30 servicios aminoácidos -nutrex": {
+    "initial_price": 34990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 34990.0
+      }
+    ]
+  },
+  "Byon::amino 2222 - original 160 tabletas": {
+    "initial_price": 34990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 34990.0
+      }
+    ]
+  },
+  "Byon::hydo bcaa 400 grs": {
+    "initial_price": 32990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 32990.0
+      }
+    ]
+  },
+  "Byon::ami-no express 440 grs aminoacidos": {
+    "initial_price": 36990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 36990.0
+      }
+    ]
+  },
+  "Byon::bcaa 6000 recovery aminoácidos nutrex": {
+    "initial_price": 22990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 22990.0
+      }
+    ]
+  },
+  "Byon::l-triptófano 500 mg swanson 60 cápsulas": {
+    "initial_price": 19490.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 19490.0
+      }
+    ]
+  },
+  "Byon::bcaa polvo, aminoácidos (228 gr)": {
+    "initial_price": 31990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 31990.0
+      }
+    ]
+  },
+  "Byon::bcaa revolution 12:1:1 (30 servicios)": {
+    "initial_price": 24990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 24990.0
+      }
+    ]
+  },
+  "Byon::bcaa 1000 on 200 caps": {
+    "initial_price": 35990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 35990.0
+      }
+    ]
+  },
+  "Byon::amino 2222 - original 320 tabletas": {
+    "initial_price": 46990.0,
+    "first_seen": "2026-12-20 09:48:06",
+    "history": [
+      {
+        "timestamp": "2026-12-20 09:48:06",
+        "price": 46990.0
       }
     ]
   }

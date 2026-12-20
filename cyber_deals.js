@@ -1,15 +1,15 @@
 window.CYBER_DEALS_DATA = {
   "meta": {
-    "timestamp": "2026-12-20 09:23:18",
-    "total_stores_scanned": 12,
-    "total_products_scanned": 626,
-    "analyzed_deals_count": 391
+    "timestamp": "2026-12-20 09:48:06",
+    "total_stores_scanned": 14,
+    "total_products_scanned": 745,
+    "analyzed_deals_count": 439
   },
   "insights": {
     "avg_costs": {
-      "whey": 58.24,
-      "casein": 53.57,
-      "isolate": 66.66,
+      "whey": 57.82,
+      "casein": 53.7,
+      "isolate": 67.53,
       "eaa": 105.82
     },
     "best_picks": {
@@ -171,13 +171,13 @@ window.CYBER_DEALS_DATA = {
       }
     },
     "tier_counts": {
-      "Tier S": 52,
-      "Tier A": 60,
-      "Tier B": 40,
-      "Tier C": 143
+      "Tier S": 60,
+      "Tier A": 64,
+      "Tier B": 42,
+      "Tier C": 160
     },
-    "casein_premium_pct": -8.0,
-    "casein_tactical_advice": "La caseína micelar promedia $53.57 CLP/g versus $58.24 CLP/g de la Whey concentrada. En marcas auditadas, la OstroVit 700g en SuplementosAlMayor ($43.21/g) o BioTechUSA 2.27 kg en GlobalNutrition ($49.84/g) ofrecen el balance más costo-eficiente verificado."
+    "casein_premium_pct": -7.1,
+    "casein_tactical_advice": "La caseína micelar promedia $53.7 CLP/g versus $57.82 CLP/g de la Whey concentrada. En marcas auditadas, la OstroVit 700g en SuplementosAlMayor ($43.21/g) o BioTechUSA 2.27 kg en GlobalNutrition ($49.84/g) ofrecen el balance más costo-eficiente verificado."
   },
   "optimal_basket": {
     "target_months": 3,
@@ -193,7 +193,7 @@ window.CYBER_DEALS_DATA = {
           "weight_grams": 2268.0,
           "net_protein_grams": 1655.6,
           "cost_per_gram_clp": 37.2,
-          "permalink": "https://allnutrition.cl/products/whey-mutant-whey-protein-5-lb?_pos=1&_psq=mutant+whey&_psid=0766cacce&_ss=e",
+          "permalink": "https://allnutrition.cl/products/whey-mutant-whey-protein-5-lb?_pos=1&_psq=mutant+whey&_psid=27464495a&_ss=e",
           "available": true,
           "value_score": 85,
           "verdict": {
@@ -250,25 +250,25 @@ window.CYBER_DEALS_DATA = {
       },
       {
         "product": {
-          "source": "GlobalNutrition",
-          "title": "BioTechUSA Micellar Casein 2270g | Proteína de Liberación Lenta · Recuperación · Muscle Support",
-          "price": 98990.0,
-          "original_price": 106990.0,
-          "discount_pct": 7.5,
+          "source": "OneNutrition",
+          "title": "Caseina (5LB!) Micellar BiotechUSA",
+          "price": 93990.0,
+          "original_price": 98990.0,
+          "discount_pct": 5.1,
           "category": "casein",
-          "weight_grams": 2270.0,
-          "net_protein_grams": 1725.2,
-          "cost_per_gram_clp": 57.38,
-          "permalink": "https://globalnutrition.cl/products/biotechusa-micellar-casein-2270g-proteina-de-liberacion-lenta-recuperacion-muscle-support?_pos=1&_psq=caseina&_psid=f44519e33&_ss=e",
+          "weight_grams": 2268.0,
+          "net_protein_grams": 1723.7,
+          "cost_per_gram_clp": 54.53,
+          "permalink": "https://onenutrition.cl/products/caseina-5lb-micellar-biotechusa?_pos=1&_psq=caseina&_psid=3e99756f5&_ss=e",
           "available": true,
-          "value_score": 73,
+          "value_score": 75,
           "verdict": {
             "status": "BUENA_OPCION",
             "badge": "✅ Calidad Confiable (Tier A)",
             "badge_color": "cyan",
             "action": "Recomendado",
-            "reason": "Precio justo Cyber ($57.38 CLP/g) con respaldo de calidad (BioTechUSA).",
-            "value_score": 73,
+            "reason": "Precio justo Cyber ($54.53 CLP/g) con respaldo de calidad (BioTechUSA).",
+            "value_score": 75,
             "trust": {
               "tier": "Tier A",
               "brand_name": "BioTechUSA",
@@ -297,15 +297,15 @@ window.CYBER_DEALS_DATA = {
             "notes": "Fabricante europeo bajo estricta regulación de la EFSA. Caseína micelar pura sin rellenos."
           },
           "price_change": {
-            "initial_price": 85990.0,
-            "diff_clp": 13000.0,
-            "diff_pct": 15.1,
-            "status": "SUBIO"
+            "initial_price": 93990.0,
+            "diff_clp": 0.0,
+            "diff_pct": 0.0,
+            "status": "IGUAL"
           }
         },
         "units": 1,
         "role": "Recuperación Nocturna (Caseína)",
-        "subtotal": 98990.0,
+        "subtotal": 93990.0,
         "trust": {
           "tier": "Tier A",
           "brand_name": "BioTechUSA",
@@ -321,11 +321,11 @@ window.CYBER_DEALS_DATA = {
         }
       }
     ],
-    "total_cost_clp": 160580.0,
-    "total_protein_grams": 3380.8,
-    "avg_cost_per_gram_clp": 47.5,
-    "estimated_savings_clp": 35506.40000000002,
-    "daily_cost_clp": 1784.0
+    "total_cost_clp": 155580.0,
+    "total_protein_grams": 3379.3,
+    "avg_cost_per_gram_clp": 46.04,
+    "estimated_savings_clp": 40419.40000000002,
+    "daily_cost_clp": 1729.0
   },
   "deals": [
     {
@@ -444,7 +444,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 37.2,
-      "permalink": "https://allnutrition.cl/products/whey-mutant-whey-protein-5-lb?_pos=1&_psq=mutant+whey&_psid=0766cacce&_ss=e",
+      "permalink": "https://allnutrition.cl/products/whey-mutant-whey-protein-5-lb?_pos=1&_psq=mutant+whey&_psid=27464495a&_ss=e",
       "available": true,
       "value_score": 85,
       "verdict": {
@@ -494,7 +494,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 5896.7,
       "net_protein_grams": 4304.6,
       "cost_per_gram_clp": 15.1,
-      "permalink": "https://globalnutrition.cl/products/bpi-sports-bulk-muscle-xl-ganador-masa-13lb-48-servicios?_pos=5&_psq=gold+standard&_psid=ac2624c87&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/bpi-sports-bulk-muscle-xl-ganador-masa-13lb-48-servicios?_pos=6&_psq=gold+standard&_psid=fbec09704&_ss=e",
       "available": true,
       "value_score": 83,
       "verdict": {
@@ -733,6 +733,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "GlobalNutrition",
+      "title": "4Active Dualforce Proteína Whey + Caseína 2270 g | 76 Servicios · 24g Proteína · Sin Azúcar (Copy)",
+      "price": 42990.0,
+      "original_price": 56990.0,
+      "discount_pct": 24.6,
+      "category": "whey",
+      "weight_grams": 2270.0,
+      "net_protein_grams": 1657.1,
+      "cost_per_gram_clp": 25.94,
+      "permalink": "https://globalnutrition.cl/products/4active-dualforce-proteina-whey-caseina-900-g-30-servicios-24g-proteina-sin-azucar-copy?_pos=10&_psq=caseina&_psid=934c4a824&_ss=e",
+      "available": true,
+      "value_score": 81,
+      "verdict": {
+        "status": "PRECAUCION_MARCA",
+        "badge": "⚠️ Barata pero Sin Certificación",
+        "badge_color": "amber",
+        "action": "Comprar con reserva",
+        "reason": "Precio tentador de $25.94 CLP/g, pero la marca carece de sellos independientes (Informed-Choice/NSF). Riesgo de subdosificación o amino spiking (estudio SERNAC/ODECU).",
+        "value_score": 81,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "4Active",
+          "trust_score": 52,
+          "certifications": [
+            "Sin sellos de calidad internacional"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "Blend económico local; carece de certificación de pureza por laboratorios externos."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "4Active",
+        "trust_score": 52,
+        "certifications": [
+          "Sin sellos de calidad internacional"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "Blend económico local; carece de certificación de pureza por laboratorios externos."
+      },
+      "price_change": {
+        "initial_price": 42990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "All Nutrition",
       "title": "100% WHEY GOURMET PROTEIN MIX 5 LB, MUTANT",
       "price": 63740.0,
@@ -742,7 +790,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 38.5,
-      "permalink": "https://allnutrition.cl/products/100-whey-gourmet-protein-mix-5-lb-mutant?_pos=4&_psq=mutant+whey&_psid=0766cacce&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-gourmet-protein-mix-5-lb-mutant?_pos=4&_psq=mutant+whey&_psid=27464495a&_ss=e",
       "available": true,
       "value_score": 81,
       "verdict": {
@@ -777,6 +825,56 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 63740.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Whey 5 lbs Gourmet Mutant",
+      "price": 64990.0,
+      "original_price": 76990.0,
+      "discount_pct": 15.6,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 39.25,
+      "permalink": "https://byon.cl/products/whey-5-lbs-mutant?_pos=7&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 81,
+      "verdict": {
+        "status": "COMPRA_INMEDIATA",
+        "badge": "🔥 Ganga Certificada (Tier A)",
+        "badge_color": "emerald",
+        "action": "Comprar ahora",
+        "reason": "Excelente ratio de $39.25 CLP/g en marca auditada (Mutant (PVL / Fit Foods)). Sellos: Informed-Choice, cGMP Certified (Canadá).",
+        "value_score": 81,
+        "trust": {
+          "tier": "Tier A",
+          "brand_name": "Mutant (PVL / Fit Foods)",
+          "trust_score": 88,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (Canadá)"
+          ],
+          "spiking_risk": "Muy Bajo",
+          "notes": "Planta propia en Canadá (Fit Foods). Sellos Informed-Choice en cada formulación."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier A",
+        "brand_name": "Mutant (PVL / Fit Foods)",
+        "trust_score": 88,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (Canadá)"
+        ],
+        "spiking_risk": "Muy Bajo",
+        "notes": "Planta propia en Canadá (Fit Foods). Sellos Informed-Choice en cada formulación."
+      },
+      "price_change": {
+        "initial_price": 64990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -888,7 +986,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1950.5,
       "cost_per_gram_clp": 50.11,
-      "permalink": "https://allnutrition.cl/products/iso-surge-triple-chocolate-5lb-mtant?_pos=3&_psq=mutant+whey&_psid=0766cacce&_ss=e",
+      "permalink": "https://allnutrition.cl/products/iso-surge-triple-chocolate-5lb-mtant?_pos=3&_psq=mutant+whey&_psid=27464495a&_ss=e",
       "available": true,
       "value_score": 79,
       "verdict": {
@@ -1131,6 +1229,56 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "OneNutrition",
+      "title": "WHEY (5 lb) MUTANT",
+      "price": 62990.0,
+      "original_price": 67990.0,
+      "discount_pct": 7.4,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 38.05,
+      "permalink": "https://onenutrition.cl/products/whey-5-lb-mutant-s-401-003-5lb-2?_pos=5&_psq=whey&_psid=4938ee49f&_ss=e",
+      "available": true,
+      "value_score": 78,
+      "verdict": {
+        "status": "BUENA_OPCION",
+        "badge": "✅ Calidad Confiable (Tier A)",
+        "badge_color": "cyan",
+        "action": "Recomendado",
+        "reason": "Precio justo Cyber ($38.05 CLP/g) con respaldo de calidad (Mutant (PVL / Fit Foods)).",
+        "value_score": 78,
+        "trust": {
+          "tier": "Tier A",
+          "brand_name": "Mutant (PVL / Fit Foods)",
+          "trust_score": 88,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (Canadá)"
+          ],
+          "spiking_risk": "Muy Bajo",
+          "notes": "Planta propia en Canadá (Fit Foods). Sellos Informed-Choice en cada formulación."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier A",
+        "brand_name": "Mutant (PVL / Fit Foods)",
+        "trust_score": 88,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (Canadá)"
+        ],
+        "spiking_risk": "Muy Bajo",
+        "notes": "Planta propia en Canadá (Fit Foods). Sellos Informed-Choice en cada formulación."
+      },
+      "price_change": {
+        "initial_price": 62990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "GlobalNutrition",
       "title": "Dynutrition Whey Complex Tempro Dorian Yates 2.25 kg | 75 Servicios · 24g Proteína Multi-Fase",
       "price": 68990.0,
@@ -1140,7 +1288,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2250.0,
       "net_protein_grams": 1642.5,
       "cost_per_gram_clp": 42.0,
-      "permalink": "https://globalnutrition.cl/products/dynutrition-whey-complex-tempro-dorian-yates-2-25kg-75-servicios?_pos=2&_psq=caseina&_psid=f44519e33&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/dynutrition-whey-complex-tempro-dorian-yates-2-25kg-75-servicios?_pos=10&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 78,
       "verdict": {
@@ -1194,7 +1342,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 900.0,
       "net_protein_grams": 657.0,
       "cost_per_gram_clp": 31.58,
-      "permalink": "https://www.mixgreen.cl/products/proteina-vegana-capuccino-900g?_pos=7&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-vegana-capuccino-900g?_pos=7&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 77,
       "verdict": {
@@ -1621,6 +1769,56 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "OneNutrition",
+      "title": "SYNTHA-6 (5lb) BSN",
+      "price": 64990.0,
+      "original_price": 69990.0,
+      "discount_pct": 7.1,
+      "category": "default",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 39.25,
+      "permalink": "https://onenutrition.cl/products/syntha-6-5lb-bsn?_pos=5&_psq=caseina&_psid=3e99756f5&_ss=e",
+      "available": true,
+      "value_score": 76,
+      "verdict": {
+        "status": "BUENA_OPCION",
+        "badge": "✅ Calidad Confiable (Tier A)",
+        "badge_color": "cyan",
+        "action": "Recomendado",
+        "reason": "Precio justo Cyber ($39.25 CLP/g) con respaldo de calidad (BSN (Syntha-6)).",
+        "value_score": 76,
+        "trust": {
+          "tier": "Tier A",
+          "brand_name": "BSN (Syntha-6)",
+          "trust_score": 88,
+          "certifications": [
+            "Glanbia QA",
+            "cGMP (USA)"
+          ],
+          "spiking_risk": "Muy Bajo",
+          "notes": "Filial de Glanbia. Excelente perfil de asimilación y digestibilidad."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier A",
+        "brand_name": "BSN (Syntha-6)",
+        "trust_score": 88,
+        "certifications": [
+          "Glanbia QA",
+          "cGMP (USA)"
+        ],
+        "spiking_risk": "Muy Bajo",
+        "notes": "Filial de Glanbia. Excelente perfil de asimilación y digestibilidad."
+      },
+      "price_change": {
+        "initial_price": 64990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "GlobalNutrition",
       "title": "Dynutrition ShadoWhey Isolate Dorian Yates 2 kg | 66 Servicios · 26g Proteína · Bajo en Carbos",
       "price": 91990.0,
@@ -1630,7 +1828,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1720.0,
       "cost_per_gram_clp": 53.48,
-      "permalink": "https://globalnutrition.cl/products/dynutrition-shadowhey-isolate-dorian-yates-2kg-66-servicios?_pos=9&_psq=caseina&_psid=f44519e33&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/dynutrition-shadowhey-isolate-dorian-yates-2kg-66-servicios?_pos=5&_psq=gold+standard&_psid=fbec09704&_ss=e",
       "available": true,
       "value_score": 76,
       "verdict": {
@@ -1917,6 +2115,110 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 61650.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Syntha 6 Whey Protein 5 lbs",
+      "price": 71990.0,
+      "original_price": 83990.0,
+      "discount_pct": 14.3,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 43.48,
+      "permalink": "https://byon.cl/products/syntha-6-whey-protein-5-lbs?_pos=1&_psq=caseina&_psid=a8ff756f5&_ss=e",
+      "available": true,
+      "value_score": 75,
+      "verdict": {
+        "status": "BUENA_OPCION",
+        "badge": "✅ Calidad Confiable (Tier A)",
+        "badge_color": "cyan",
+        "action": "Recomendado",
+        "reason": "Precio justo Cyber ($43.48 CLP/g) con respaldo de calidad (BSN (Syntha-6)).",
+        "value_score": 75,
+        "trust": {
+          "tier": "Tier A",
+          "brand_name": "BSN (Syntha-6)",
+          "trust_score": 88,
+          "certifications": [
+            "Glanbia QA",
+            "cGMP (USA)"
+          ],
+          "spiking_risk": "Muy Bajo",
+          "notes": "Filial de Glanbia. Excelente perfil de asimilación y digestibilidad."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier A",
+        "brand_name": "BSN (Syntha-6)",
+        "trust_score": 88,
+        "certifications": [
+          "Glanbia QA",
+          "cGMP (USA)"
+        ],
+        "spiking_risk": "Muy Bajo",
+        "notes": "Filial de Glanbia. Excelente perfil de asimilación y digestibilidad."
+      },
+      "price_change": {
+        "initial_price": 71990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "Caseina (5LB!) Micellar BiotechUSA",
+      "price": 93990.0,
+      "original_price": 98990.0,
+      "discount_pct": 5.1,
+      "category": "casein",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1723.7,
+      "cost_per_gram_clp": 54.53,
+      "permalink": "https://onenutrition.cl/products/caseina-5lb-micellar-biotechusa?_pos=1&_psq=caseina&_psid=3e99756f5&_ss=e",
+      "available": true,
+      "value_score": 75,
+      "verdict": {
+        "status": "BUENA_OPCION",
+        "badge": "✅ Calidad Confiable (Tier A)",
+        "badge_color": "cyan",
+        "action": "Recomendado",
+        "reason": "Precio justo Cyber ($54.53 CLP/g) con respaldo de calidad (BioTechUSA).",
+        "value_score": 75,
+        "trust": {
+          "tier": "Tier A",
+          "brand_name": "BioTechUSA",
+          "trust_score": 91,
+          "certifications": [
+            "EFSA (Unión Europea)",
+            "ISO 22000",
+            "HACCP",
+            "GMP"
+          ],
+          "spiking_risk": "Muy Bajo",
+          "notes": "Fabricante europeo bajo estricta regulación de la EFSA. Caseína micelar pura sin rellenos."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier A",
+        "brand_name": "BioTechUSA",
+        "trust_score": 91,
+        "certifications": [
+          "EFSA (Unión Europea)",
+          "ISO 22000",
+          "HACCP",
+          "GMP"
+        ],
+        "spiking_risk": "Muy Bajo",
+        "notes": "Fabricante europeo bajo estricta regulación de la EFSA. Caseína micelar pura sin rellenos."
+      },
+      "price_change": {
+        "initial_price": 93990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -2369,6 +2671,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "100% Whey Protein 5 lbs - Nutrex Original",
+      "price": 70990.0,
+      "original_price": 84990.0,
+      "discount_pct": 16.5,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 42.88,
+      "permalink": "https://byon.cl/products/byon-nutrex-100-whey-protein-5-lbs?_pos=10&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 74,
+      "verdict": {
+        "status": "BUENA_OPCION",
+        "badge": "✅ Calidad Confiable (Tier B)",
+        "badge_color": "cyan",
+        "action": "Recomendado",
+        "reason": "Precio justo Cyber ($42.88 CLP/g) con respaldo de calidad (Nutrex Research).",
+        "value_score": 74,
+        "trust": {
+          "tier": "Tier B",
+          "brand_name": "Nutrex Research",
+          "trust_score": 77,
+          "certifications": [
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Bajo",
+          "notes": "Marca consolidada estadounidense con presencia global y estándares cGMP."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier B",
+        "brand_name": "Nutrex Research",
+        "trust_score": 77,
+        "certifications": [
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Bajo",
+        "notes": "Marca consolidada estadounidense con presencia global y estándares cGMP."
+      },
+      "price_change": {
+        "initial_price": 70990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "SportNutriShop",
       "title": "GANADOR DE PESO JUMBO 3520GR 16 SERVICIOS - SCITEC NUTRITION",
       "price": 63000.0,
@@ -2426,7 +2776,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 800.0,
       "net_protein_grams": 584.0,
       "cost_per_gram_clp": 28.92,
-      "permalink": "https://www.mixgreen.cl/products/proteina-vegana-para-cocinar-800g?_pos=8&_psq=isolate&_psid=fcea98770&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-vegana-para-cocinar-800g?_pos=8&_psq=isolate&_psid=82ed198b2&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -2522,7 +2872,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 34.86,
-      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-vegana-sabor-vainilla-1kg-nine9-brands?_pos=5&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-vegana-sabor-vainilla-1kg-nine9-brands?_pos=5&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -2570,7 +2920,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 34.86,
-      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-vegana-sabor-cacao-1kg-nine9-brands?_pos=6&_psq=casein&_psid=feba06aba&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-vegana-sabor-cacao-1kg-nine9-brands?_pos=6&_psq=casein&_psid=a14038a16&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -2618,7 +2968,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 34.86,
-      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-vegana-sabor-pistacho-1kg-nine9-brands?_pos=10&_psq=isolate&_psid=fcea98770&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-vegana-sabor-pistacho-1kg-nine9-brands?_pos=10&_psq=isolate&_psid=82ed198b2&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -2716,7 +3066,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1320.0,
       "net_protein_grams": 963.6,
       "cost_per_gram_clp": 36.31,
-      "permalink": "https://www.mixgreen.cl/products/veggipro-one-1320-g?_pos=7&_psq=casein&_psid=feba06aba&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/veggipro-one-1320-g?_pos=7&_psq=casein&_psid=a14038a16&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -2764,7 +3114,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1320.0,
       "net_protein_grams": 963.6,
       "cost_per_gram_clp": 36.31,
-      "permalink": "https://www.mixgreen.cl/products/veggipro-sabor-chocolate-proteina-vegana-1320-g?_pos=9&_psq=casein&_psid=feba06aba&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/veggipro-sabor-chocolate-proteina-vegana-1320-g?_pos=8&_psq=casein&_psid=a14038a16&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -2920,7 +3270,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 780.2,
       "cost_per_gram_clp": 51.26,
-      "permalink": "https://allnutrition.cl/products/protein-isolate-2lb-proteina-vegetariana?_pos=5&_psq=isolate&_psid=446532f3b&_ss=e",
+      "permalink": "https://allnutrition.cl/products/protein-isolate-2lb-proteina-vegetariana?_pos=5&_psq=isolate&_psid=d6a12dcc2&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -2970,7 +3320,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2270.0,
       "net_protein_grams": 1725.2,
       "cost_per_gram_clp": 57.38,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-micellar-casein-2270g-proteina-de-liberacion-lenta-recuperacion-muscle-support?_pos=1&_psq=caseina&_psid=f44519e33&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-micellar-casein-2270g-proteina-de-liberacion-lenta-recuperacion-muscle-support?_pos=1&_psq=caseina&_psid=934c4a824&_ss=e",
       "available": true,
       "value_score": 73,
       "verdict": {
@@ -4120,7 +4470,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 35.6,
-      "permalink": "https://www.mixgreen.cl/products/proteina-suero-de-leche-vainilla-1kg-copia?_pos=6&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-suero-de-leche-vainilla-1kg-copia?_pos=6&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 69,
       "verdict": {
@@ -4264,7 +4614,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1460.0,
       "cost_per_gram_clp": 39.72,
-      "permalink": "https://globalnutrition.cl/products/proteina-blade-sport-66-servicios-2000-g?_pos=2&_psq=gold+standard&_psid=ac2624c87&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/proteina-blade-sport-66-servicios-2000-g?_pos=2&_psq=gold+standard&_psid=fbec09704&_ss=e",
       "available": true,
       "value_score": 68,
       "verdict": {
@@ -4408,7 +4758,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1460.0,
       "cost_per_gram_clp": 52.05,
-      "permalink": "https://globalnutrition.cl/products/dynutrition-shadowhey-100-whey-dorian-yates-2kg-66-servicios?_pos=1&_psq=gold+standard&_psid=ac2624c87&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/dynutrition-shadowhey-100-whey-dorian-yates-2kg-66-servicios?_pos=1&_psq=gold+standard&_psid=fbec09704&_ss=e",
       "available": true,
       "value_score": 68,
       "verdict": {
@@ -4557,54 +4907,6 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
-      "source": "T4T",
-      "title": "WHEY Protein (SIN Gluten / Lactosa / Azúcar) - 2000 grs / 71 servicios, sabores",
-      "price": 57990.0,
-      "original_price": 61990.0,
-      "discount_pct": 6.5,
-      "category": "whey",
-      "weight_grams": 2000.0,
-      "net_protein_grams": 1460.0,
-      "cost_per_gram_clp": 39.72,
-      "permalink": "https://t4t.cl/products/whey-protein-sin-gluten-lactosa-azucar-2000-grs-71-servicios-chocolate-suizo?_pos=10&_psq=casein&_psid=8fbcbdb1d&_ss=e",
-      "available": true,
-      "value_score": 67,
-      "verdict": {
-        "status": "REGULAR",
-        "badge": "ℹ️ Opción Regular (Tier C)",
-        "badge_color": "blue",
-        "action": "Evaluar según stock",
-        "reason": "Precio de mercado estándar sin descuento llamativo en Marca No Auditada.",
-        "value_score": 67,
-        "trust": {
-          "tier": "Tier C",
-          "brand_name": "Marca No Auditada",
-          "trust_score": 55,
-          "certifications": [
-            "Sin sellos auditados"
-          ],
-          "spiking_risk": "Medio / Alto",
-          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier C",
-        "brand_name": "Marca No Auditada",
-        "trust_score": 55,
-        "certifications": [
-          "Sin sellos auditados"
-        ],
-        "spiking_risk": "Medio / Alto",
-        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-      },
-      "price_change": {
-        "initial_price": 57990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
       "source": "All Nutrition",
       "title": "Hardcore Whey Gourmet Protein  (5 Lb) - Mutant",
       "price": 83290.0,
@@ -4614,7 +4916,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 50.31,
-      "permalink": "https://allnutrition.cl/products/hardcore-whey-gourmet-protein-5-lb-mutant?_pos=7&_psq=mutant+whey&_psid=0766cacce&_ss=e",
+      "permalink": "https://allnutrition.cl/products/hardcore-whey-gourmet-protein-5-lb-mutant?_pos=7&_psq=mutant+whey&_psid=27464495a&_ss=e",
       "available": true,
       "value_score": 67,
       "verdict": {
@@ -4664,7 +4966,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2270.0,
       "net_protein_grams": 1657.1,
       "cost_per_gram_clp": 51.29,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-platinum-whey-proteina-aislada-2-27kg-88-servicios?_pos=8&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-platinum-whey-proteina-aislada-2-27kg-88-servicios?_pos=8&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 67,
       "verdict": {
@@ -4706,6 +5008,54 @@ window.CYBER_DEALS_DATA = {
         "diff_clp": 2000.0,
         "diff_pct": 2.4,
         "status": "SUBIO"
+      }
+    },
+    {
+      "source": "GlobalNutrition",
+      "title": "4Active Dualforce Proteína Whey + Caseína 900 g | 30 Servicios · 24g Proteína · Sin Azúcar",
+      "price": 25990.0,
+      "original_price": 29990.0,
+      "discount_pct": 13.3,
+      "category": "whey",
+      "weight_grams": 900.0,
+      "net_protein_grams": 657.0,
+      "cost_per_gram_clp": 39.56,
+      "permalink": "https://globalnutrition.cl/products/4active-dualforce-proteina-whey-caseina-900g-30-servicios?_pos=9&_psq=caseina&_psid=934c4a824&_ss=e",
+      "available": true,
+      "value_score": 66,
+      "verdict": {
+        "status": "REGULAR",
+        "badge": "ℹ️ Opción Regular (Tier C)",
+        "badge_color": "blue",
+        "action": "Evaluar según stock",
+        "reason": "Precio de mercado estándar sin descuento llamativo en 4Active.",
+        "value_score": 66,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "4Active",
+          "trust_score": 52,
+          "certifications": [
+            "Sin sellos de calidad internacional"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "Blend económico local; carece de certificación de pureza por laboratorios externos."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "4Active",
+        "trust_score": 52,
+        "certifications": [
+          "Sin sellos de calidad internacional"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "Blend económico local; carece de certificación de pureza por laboratorios externos."
+      },
+      "price_change": {
+        "initial_price": 25990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
       }
     },
     {
@@ -4814,7 +5164,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1814.4,
       "net_protein_grams": 1324.5,
       "cost_per_gram_clp": 43.48,
-      "permalink": "https://allnutrition.cl/products/100-whey-dual-4-lb-triple-chocolate-vanilla-ice-cream-mtant?_pos=6&_psq=mutant+whey&_psid=0766cacce&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-dual-4-lb-triple-chocolate-vanilla-ice-cream-mtant?_pos=6&_psq=mutant+whey&_psid=27464495a&_ss=e",
       "available": true,
       "value_score": 66,
       "verdict": {
@@ -4910,7 +5260,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 400.0,
       "net_protein_grams": 292.0,
       "cost_per_gram_clp": 34.55,
-      "permalink": "https://www.mixgreen.cl/products/10302-leche-de-cabra-en-polvo-entera-400-g-dagoat?_pos=2&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/10302-leche-de-cabra-en-polvo-entera-400-g-dagoat?_pos=3&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 64,
       "verdict": {
@@ -4958,7 +5308,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 350.0,
       "net_protein_grams": 255.5,
       "cost_per_gram_clp": 42.47,
-      "permalink": "https://www.mixgreen.cl/products/proteina-suero-de-leche-vainilla-350g?_pos=7&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-suero-de-leche-vainilla-350g?_pos=7&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 64,
       "verdict": {
@@ -5006,7 +5356,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 47.71,
-      "permalink": "https://globalnutrition.cl/products/bsn-syntha-6-proteina-whey-2-27kg-48-servicios?_pos=7&_psq=caseina&_psid=f44519e33&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/bsn-syntha-6-proteina-whey-2-27kg-48-servicios?_pos=6&_psq=caseina&_psid=934c4a824&_ss=e",
       "available": true,
       "value_score": 64,
       "verdict": {
@@ -5056,7 +5406,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 50.13,
-      "permalink": "https://allnutrition.cl/products/syntha-6-5-lb?_pos=9&_psq=casein&_psid=a2aa059e5&_ss=e",
+      "permalink": "https://allnutrition.cl/products/syntha-6-5-lb?_pos=10&_psq=casein&_psid=a21607596&_ss=e",
       "available": true,
       "value_score": 64,
       "verdict": {
@@ -5106,7 +5456,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1720.0,
       "cost_per_gram_clp": 57.55,
-      "permalink": "https://globalnutrition.cl/products/4active-100-isolate-protein-2000g?_pos=3&_psq=isolate&_psid=25175a66d&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/4active-100-isolate-protein-2000g?_pos=4&_psq=isolate&_psid=565308b70&_ss=e",
       "available": true,
       "value_score": 64,
       "verdict": {
@@ -5154,7 +5504,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1950.5,
       "cost_per_gram_clp": 61.0,
-      "permalink": "https://globalnutrition.cl/products/raw-nutrition-itholate-protein-5-lb-76-servicios-whey-isolate-alta-pureza-y-recuperacion-muscular?_pos=4&_psq=isolate&_psid=25175a66d&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/raw-nutrition-itholate-protein-5-lb-76-servicios-whey-isolate-alta-pureza-y-recuperacion-muscular?_pos=3&_psq=isolate&_psid=565308b70&_ss=e",
       "available": true,
       "value_score": 62,
       "verdict": {
@@ -5352,7 +5702,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 900.0,
       "net_protein_grams": 657.0,
       "cost_per_gram_clp": 39.86,
-      "permalink": "https://www.mixgreen.cl/products/10303-leche-de-cabra-en-polvo-descremada-900-g-dagoat?_pos=3&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/10303-leche-de-cabra-en-polvo-descremada-900-g-dagoat?_pos=4&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 60,
       "verdict": {
@@ -5656,7 +6006,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2350.0,
       "net_protein_grams": 1715.5,
       "cost_per_gram_clp": 44.88,
-      "permalink": "https://www.mixgreen.cl/products/100-whey-protein-professional-chocolate-2-350g-scitec-nutrition?_pos=6&_psq=gold+standard&_psid=5c2eaebda&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/100-whey-protein-professional-chocolate-2-350g-scitec-nutrition?_pos=4&_psq=gold+standard&_psid=8d5b9a5fa&_ss=e",
       "available": true,
       "value_score": 59,
       "verdict": {
@@ -5695,56 +6045,6 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
-      "source": "All Nutrition",
-      "title": "TROPHIX 5 LB, SYNTRAX",
-      "price": 79990.0,
-      "original_price": null,
-      "discount_pct": 0.0,
-      "category": "default",
-      "weight_grams": 2268.0,
-      "net_protein_grams": 1655.6,
-      "cost_per_gram_clp": 48.31,
-      "permalink": "https://allnutrition.cl/products/trophix-5-lb-syntrax?_pos=7&_psq=caseina&_psid=3f75a9b07&_ss=e",
-      "available": true,
-      "value_score": 59,
-      "verdict": {
-        "status": "NO_CONVIENE",
-        "badge": "⚠️ Sobreprecio / Esperar",
-        "badge_color": "amber",
-        "action": "Esperar rebaja",
-        "reason": "Costo por gramo ($48.31 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
-        "value_score": 59,
-        "trust": {
-          "tier": "Tier B",
-          "brand_name": "Syntrax",
-          "trust_score": 76,
-          "certifications": [
-            "Promina Whey",
-            "cGMP (USA)"
-          ],
-          "spiking_risk": "Bajo",
-          "notes": "Proteína estadounidense con tecnología Promina y buena biodisponibilidad."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier B",
-        "brand_name": "Syntrax",
-        "trust_score": 76,
-        "certifications": [
-          "Promina Whey",
-          "cGMP (USA)"
-        ],
-        "spiking_risk": "Bajo",
-        "notes": "Proteína estadounidense con tecnología Promina y buena biodisponibilidad."
-      },
-      "price_change": {
-        "initial_price": 79990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
       "source": "Winkler Nutrition",
       "title": "Beef Pro Win-Proteína 2 kg - 60 porciones",
       "price": 64990.0,
@@ -5754,7 +6054,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1460.0,
       "cost_per_gram_clp": 44.51,
-      "permalink": "https://winklernutrition.cl/products/proteina-carne-beef-pro-win-2-kg?_pos=10&_psq=caseina&_psid=df5174f0e&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-carne-beef-pro-win-2-kg?_pos=10&_psq=caseina&_psid=76ac520a5&_ss=e",
       "available": true,
       "value_score": 58,
       "verdict": {
@@ -5850,7 +6150,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 400.0,
       "net_protein_grams": 292.0,
       "cost_per_gram_clp": 47.91,
-      "permalink": "https://www.mixgreen.cl/products/proteina-vegana-capuccino-400g?_pos=1&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-vegana-capuccino-400g?_pos=2&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 58,
       "verdict": {
@@ -5939,6 +6239,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "OneNutrition",
+      "title": "NITRO TECH WHEY GOLD 5LB MUSCLETECH",
+      "price": 79990.0,
+      "original_price": 84990.0,
+      "discount_pct": 5.9,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 48.31,
+      "permalink": "https://onenutrition.cl/products/nitro-tech-whey-gold-5-lb?_pos=8&_psq=whey&_psid=4938ee49f&_ss=e",
+      "available": true,
+      "value_score": 57,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($48.31 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 57,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 79990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "OutletFit",
       "title": "Prostar 100% Whey Protein 5 lb | Ultimate Nutrition",
       "price": 91990.0,
@@ -5998,7 +6346,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 760.0,
       "cost_per_gram_clp": 56.57,
-      "permalink": "https://winklernutrition.cl/products/proteina-caseina-micellar-casein-1-kg?_pos=1&_psq=caseina&_psid=df5174f0e&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-caseina-micellar-casein-1-kg?_pos=1&_psq=caseina&_psid=76ac520a5&_ss=e",
       "available": true,
       "value_score": 57,
       "verdict": {
@@ -6094,7 +6442,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 662.3,
       "cost_per_gram_clp": 49.6,
-      "permalink": "https://www.mixgreen.cl/products/100-whey-protein-sabor-vainilla-2lb-nutrex?_pos=1&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/100-whey-protein-sabor-vainilla-2lb-nutrex?_pos=1&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 56,
       "verdict": {
@@ -6175,6 +6523,56 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 40555.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "PROSTAR 100% WHEY (5.2 LB) ULTIMATE NUTRITION + CAFEÍNA MUTANT 240 TABLETAS",
+      "price": 94990.0,
+      "original_price": 99990.0,
+      "discount_pct": 5.0,
+      "category": "whey",
+      "weight_grams": 2358.7,
+      "net_protein_grams": 1721.9,
+      "cost_per_gram_clp": 55.17,
+      "permalink": "https://onenutrition.cl/products/prostar-whey-ultimate-nutrition-68261286743119?_pos=4&_psq=whey&_psid=4938ee49f&_ss=e",
+      "available": true,
+      "value_score": 56,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($55.17 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 56,
+        "trust": {
+          "tier": "Tier A",
+          "brand_name": "Mutant (PVL / Fit Foods)",
+          "trust_score": 88,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (Canadá)"
+          ],
+          "spiking_risk": "Muy Bajo",
+          "notes": "Planta propia en Canadá (Fit Foods). Sellos Informed-Choice en cada formulación."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier A",
+        "brand_name": "Mutant (PVL / Fit Foods)",
+        "trust_score": 88,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (Canadá)"
+        ],
+        "spiking_risk": "Muy Bajo",
+        "notes": "Planta propia en Canadá (Fit Foods). Sellos Informed-Choice en cada formulación."
+      },
+      "price_change": {
+        "initial_price": 94990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -6292,7 +6690,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 689.5,
       "cost_per_gram_clp": 60.9,
-      "permalink": "https://allnutrition.cl/products/micellar-creme-2-lb-milkshake-syntrax?_pos=1&_psq=caseina&_psid=3f75a9b07&_ss=e",
+      "permalink": "https://allnutrition.cl/products/micellar-creme-2-lb-milkshake-syntrax?_pos=1&_psq=caseina&_psid=7419255fe&_ss=e",
       "available": true,
       "value_score": 56,
       "verdict": {
@@ -6333,6 +6731,60 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Gold Standard 100% Whey Protein 5 lbs",
+      "price": 103990.0,
+      "original_price": 124990.0,
+      "discount_pct": 16.8,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 62.81,
+      "permalink": "https://byon.cl/products/gold-standard-whey-5lbs?_pos=2&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 56,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($62.81 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 56,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 103990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "MixGreen",
       "title": "Leche de Cabra en Polvo, Descremada, 400 g",
       "price": 11890.0,
@@ -6342,7 +6794,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 400.0,
       "net_protein_grams": 292.0,
       "cost_per_gram_clp": 40.72,
-      "permalink": "https://www.mixgreen.cl/products/10304-leche-de-cabra-en-polvo-descremada-400-g-dagoat?_pos=4&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/10304-leche-de-cabra-en-polvo-descremada-400-g-dagoat?_pos=1&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 55,
       "verdict": {
@@ -6786,7 +7238,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1460.0,
       "cost_per_gram_clp": 51.36,
-      "permalink": "https://globalnutrition.cl/products/whey-protein-4active-2000-grs-71-servicios?_pos=1&_psq=mutant+whey&_psid=d87c646d4&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/whey-protein-4active-2000-grs-71-servicios?_pos=1&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 54,
       "verdict": {
@@ -6822,6 +7274,60 @@ window.CYBER_DEALS_DATA = {
         "diff_clp": 15000.0,
         "diff_pct": 25.0,
         "status": "SUBIO"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "GOLD STANDARD 100% WHEY (5LB) OPTIMUM NUTRITION",
+      "price": 96990.0,
+      "original_price": 99990.0,
+      "discount_pct": 3.0,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 58.58,
+      "permalink": "https://onenutrition.cl/products/gold-standard-whey-protein-68263693524350?_pos=1&_psq=whey&_psid=4938ee49f&_ss=e",
+      "available": true,
+      "value_score": 54,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($58.58 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 54,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 96990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
       }
     },
     {
@@ -6981,6 +7487,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Isofit 5lbs, Proteina Isolate",
+      "price": 113990.0,
+      "original_price": 121990.0,
+      "discount_pct": 6.6,
+      "category": "isolate",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1950.5,
+      "cost_per_gram_clp": 58.44,
+      "permalink": "https://byon.cl/products/isofit-5lbs-proteina-isolate?_pos=4&_psq=isolate&_psid=18abc2296&_ss=e",
+      "available": true,
+      "value_score": 53,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($58.44 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 53,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 113990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "GlobalNutrition",
       "title": "BioTechUSA 100% Pure Whey 1000 g | 35 Servicios · Proteína Whey para Desarrollo y Recuperación Muscular",
       "price": 42990.0,
@@ -6990,7 +7544,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 58.89,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-1000-g-35-servicios-proteina-whey-para-desarrollo-y-recuperacion-muscular?_pos=4&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-1000-g-35-servicios-proteina-whey-para-desarrollo-y-recuperacion-muscular?_pos=8&_psq=casein&_psid=6d296febb&_ss=e",
       "available": true,
       "value_score": 53,
       "verdict": {
@@ -7044,7 +7598,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1950.5,
       "cost_per_gram_clp": 64.59,
-      "permalink": "https://allnutrition.cl/products/iso-cool-isolate-protein-5-lb-original?_pos=9&_psq=isolate&_psid=446532f3b&_ss=e",
+      "permalink": "https://allnutrition.cl/products/iso-cool-isolate-protein-5-lb-original?_pos=8&_psq=isolate&_psid=d6a12dcc2&_ss=e",
       "available": true,
       "value_score": 53,
       "verdict": {
@@ -7094,7 +7648,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1950.5,
       "cost_per_gram_clp": 61.0,
-      "permalink": "https://allnutrition.cl/products/isofit-5-1-lb?_pos=3&_psq=isolate&_psid=446532f3b&_ss=e",
+      "permalink": "https://allnutrition.cl/products/isofit-5-1-lb?_pos=3&_psq=isolate&_psid=d6a12dcc2&_ss=e",
       "available": true,
       "value_score": 52,
       "verdict": {
@@ -7142,7 +7696,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 61.31,
-      "permalink": "https://allnutrition.cl/products/100-whey-protein-5lb-gold-standard-optimum-nutrition?_pos=2&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-protein-5lb-gold-standard-optimum-nutrition?_pos=2&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 52,
       "verdict": {
@@ -7231,6 +7785,56 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 149990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Iso 100 5 lbs - Versión limitada Dunkin",
+      "price": 159990.0,
+      "original_price": 179990.0,
+      "discount_pct": 11.1,
+      "category": "isolate",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1950.5,
+      "cost_per_gram_clp": 82.03,
+      "permalink": "https://byon.cl/products/iso-100-5lbs-version-limitada-dunkin?_pos=10&_psq=caseina&_psid=a8ff756f5&_ss=e",
+      "available": true,
+      "value_score": 52,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($82.03 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 52,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Dymatize",
+          "trust_score": 97,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Dymatize",
+        "trust_score": 97,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+      },
+      "price_change": {
+        "initial_price": 159990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -7590,7 +8194,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1315.4,
       "net_protein_grams": 960.2,
       "cost_per_gram_clp": 56.23,
-      "permalink": "https://globalnutrition.cl/products/bsn-syntha-6-proteina-whey-1-32kg-28-servicios?_pos=8&_psq=caseina&_psid=f44519e33&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/bsn-syntha-6-proteina-whey-1-32kg-28-servicios?_pos=7&_psq=caseina&_psid=934c4a824&_ss=e",
       "available": true,
       "value_score": 51,
       "verdict": {
@@ -7640,7 +8244,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 59.79,
-      "permalink": "https://allnutrition.cl/products/prostar-whey-5-lb-ul?_pos=1&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/prostar-whey-5-lb-ul?_pos=1&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 51,
       "verdict": {
@@ -7740,7 +8344,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1950.5,
       "cost_per_gram_clp": 82.03,
-      "permalink": "https://allnutrition.cl/products/iso-100-5lb-proteina-isolada?_pos=6&_psq=isolate&_psid=446532f3b&_ss=e",
+      "permalink": "https://allnutrition.cl/products/iso-100-5lb-proteina-isolada?_pos=6&_psq=isolate&_psid=d6a12dcc2&_ss=e",
       "available": true,
       "value_score": 51,
       "verdict": {
@@ -7781,6 +8385,60 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Pack Gold Standard 2lb Strong and Power",
+      "price": 87990.0,
+      "original_price": 112990.0,
+      "discount_pct": 22.1,
+      "category": "whey",
+      "weight_grams": 907.2,
+      "net_protein_grams": 662.3,
+      "cost_per_gram_clp": 132.86,
+      "permalink": "https://byon.cl/products/pack-strong-and-power-gold-standard-2lb-creatina-on-300g-byon?_pos=7&_psq=gold+standard&_psid=15b3175c8&_ss=e",
+      "available": true,
+      "value_score": 51,
+      "verdict": {
+        "status": "INFLADO",
+        "badge": "❌ Falsa Oferta (Precio Inflado)",
+        "badge_color": "rose",
+        "action": "No comprar",
+        "reason": "Muestra un supuesto descuento del 22.1%, pero su costo real por gramo ($132.86) sigue siendo excesivo.",
+        "value_score": 51,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 87990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "Winkler Nutrition",
       "title": "Vegan Shake Proteína Vegana 1 kg - 30 porciones",
       "price": 34990.0,
@@ -7790,7 +8448,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 47.93,
-      "permalink": "https://winklernutrition.cl/products/proteina-vegana-vegan-shake-1-kg?_pos=4&_psq=caseina&_psid=df5174f0e&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-vegana-vegan-shake-1-kg?_pos=4&_psq=caseina&_psid=76ac520a5&_ss=e",
       "available": true,
       "value_score": 50,
       "verdict": {
@@ -8131,6 +8789,56 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Prostar Whey Protein 5 lbs",
+      "price": 102990.0,
+      "original_price": 116990.0,
+      "discount_pct": 12.0,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 62.21,
+      "permalink": "https://byon.cl/products/prostar-whey-protein-5lbs-ultimate-nutrition?_pos=5&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 49,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($62.21 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 49,
+        "trust": {
+          "tier": "Tier B",
+          "brand_name": "Ultimate Nutrition",
+          "trust_score": 78,
+          "certifications": [
+            "cGMP (USA)",
+            "Historial 40 años"
+          ],
+          "spiking_risk": "Bajo",
+          "notes": "Línea ProStar con buena reputación histórica en pruebas de nitrógeno y laboratorio."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier B",
+        "brand_name": "Ultimate Nutrition",
+        "trust_score": 78,
+        "certifications": [
+          "cGMP (USA)",
+          "Historial 40 años"
+        ],
+        "spiking_risk": "Bajo",
+        "notes": "Línea ProStar con buena reputación histórica en pruebas de nitrógeno y laboratorio."
+      },
+      "price_change": {
+        "initial_price": 102990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "All Nutrition",
       "title": "100% WHEY GOURMET PROTEIN MIX 2 LB, MUTANT",
       "price": 42390.0,
@@ -8140,7 +8848,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 662.3,
       "cost_per_gram_clp": 64.0,
-      "permalink": "https://allnutrition.cl/products/100-whey-gourmet-protein-mix-2-lb-mutant?_pos=2&_psq=mutant+whey&_psid=0766cacce&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-gourmet-protein-mix-2-lb-mutant?_pos=2&_psq=mutant+whey&_psid=27464495a&_ss=e",
       "available": true,
       "value_score": 49,
       "verdict": {
@@ -8190,7 +8898,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 780.2,
       "cost_per_gram_clp": 76.89,
-      "permalink": "https://globalnutrition.cl/products/raw-nutrition-cbum-itholate-protein-2-lb-25-servicios-whey-isolate-alta-pureza-y-absorcion?_pos=5&_psq=isolate&_psid=25175a66d&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/raw-nutrition-cbum-itholate-protein-2-lb-25-servicios-whey-isolate-alta-pureza-y-absorcion?_pos=7&_psq=isolate&_psid=565308b70&_ss=e",
       "available": true,
       "value_score": 49,
       "verdict": {
@@ -8229,6 +8937,56 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 59990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Iso 100 1,4 lbs - Versión limitada Dunkin",
+      "price": 57990.0,
+      "original_price": 74990.0,
+      "discount_pct": 22.7,
+      "category": "isolate",
+      "weight_grams": 635.0,
+      "net_protein_grams": 546.1,
+      "cost_per_gram_clp": 106.19,
+      "permalink": "https://byon.cl/products/iso100-1-34lb-dymatize-edicion-dunkin?_pos=8&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 49,
+      "verdict": {
+        "status": "INFLADO",
+        "badge": "❌ Falsa Oferta (Precio Inflado)",
+        "badge_color": "rose",
+        "action": "No comprar",
+        "reason": "Muestra un supuesto descuento del 22.7%, pero su costo real por gramo ($106.19) sigue siendo excesivo.",
+        "value_score": 49,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Dymatize",
+          "trust_score": 97,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Dymatize",
+        "trust_score": 97,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+      },
+      "price_change": {
+        "initial_price": 57990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -8292,7 +9050,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2270.0,
       "net_protein_grams": 1657.1,
       "cost_per_gram_clp": 60.34,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-2-27kg-81-servicios?_pos=1&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-2-27kg-81-servicios?_pos=2&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 48,
       "verdict": {
@@ -8334,6 +9092,114 @@ window.CYBER_DEALS_DATA = {
         "diff_clp": 25000.0,
         "diff_pct": 33.3,
         "status": "SUBIO"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "100% WHEY PROTEIN ISOLATE GOLD STANDARD (5 LB) OPTIMUM NUTRITION",
+      "price": 139990.0,
+      "original_price": 144990.0,
+      "discount_pct": 3.4,
+      "category": "isolate",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1950.5,
+      "cost_per_gram_clp": 71.77,
+      "permalink": "https://onenutrition.cl/products/100-whey-protein-isolate-gold-standard-5-lb-optimum-nutrition?_pos=7&_psq=caseina&_psid=3e99756f5&_ss=e",
+      "available": true,
+      "value_score": 48,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($71.77 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 48,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 139990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "100% Whey Protein Gold Standard 2 lbs",
+      "price": 63990.0,
+      "original_price": 74990.0,
+      "discount_pct": 14.7,
+      "category": "whey",
+      "weight_grams": 907.2,
+      "net_protein_grams": 662.3,
+      "cost_per_gram_clp": 96.62,
+      "permalink": "https://byon.cl/products/gold-standard-100-whey-2lbs?_pos=3&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 48,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($96.62 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 48,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 63990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
       }
     },
     {
@@ -8394,7 +9260,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1950.5,
       "cost_per_gram_clp": 74.85,
-      "permalink": "https://allnutrition.cl/products/100-whey-protein-isolate-gf-5-lb?_pos=8&_psq=gold+standard&_psid=d2ca54871&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-protein-isolate-gf-5-lb?_pos=8&_psq=gold+standard&_psid=a5aaa47ff&_ss=e",
       "available": true,
       "value_score": 47,
       "verdict": {
@@ -8439,6 +9305,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "100% Pure Whey Protein 5 lbs",
+      "price": 92990.0,
+      "original_price": 96990.0,
+      "discount_pct": 4.1,
+      "category": "whey",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1655.6,
+      "cost_per_gram_clp": 56.17,
+      "permalink": "https://byon.cl/products/100-pure-whey-5-lbs-biotechusa?_pos=4&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 46,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($56.17 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 46,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 92990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "All Nutrition",
       "title": "Syntha 6, Whey protein (2,9 Lb) - Original",
       "price": 56990.0,
@@ -8448,7 +9362,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1315.4,
       "net_protein_grams": 960.2,
       "cost_per_gram_clp": 59.35,
-      "permalink": "https://allnutrition.cl/products/syntha-6-2-9-lb?_pos=6&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/syntha-6-2-9-lb?_pos=6&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 46,
       "verdict": {
@@ -8543,6 +9457,56 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "OneNutrition",
+      "title": "ELITE WHEY 2LB DYMATIZE",
+      "price": 42990.0,
+      "original_price": 47990.0,
+      "discount_pct": 10.4,
+      "category": "whey",
+      "weight_grams": 907.2,
+      "net_protein_grams": 662.3,
+      "cost_per_gram_clp": 64.91,
+      "permalink": "https://onenutrition.cl/products/elite-whey-2lb-dymatize?_pos=9&_psq=whey&_psid=4938ee49f&_ss=e",
+      "available": true,
+      "value_score": 46,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($64.91 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 46,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Dymatize",
+          "trust_score": 97,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Dymatize",
+        "trust_score": 97,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+      },
+      "price_change": {
+        "initial_price": 42990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "GlobalNutrition",
       "title": "Proteína Whey Aislada Sin Lactosa Iso Whey Zero BioTech USA | 908 g · 36 Servicios",
       "price": 52990.0,
@@ -8552,7 +9516,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 908.0,
       "net_protein_grams": 780.9,
       "cost_per_gram_clp": 67.86,
-      "permalink": "https://globalnutrition.cl/products/bio-iso-whey-zero-lactose-free-908g-36-servicios?_pos=9&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/bio-iso-whey-zero-lactose-free-908g-36-servicios?_pos=3&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 46,
       "verdict": {
@@ -8954,7 +9918,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 908.0,
       "net_protein_grams": 780.9,
       "cost_per_gram_clp": 93.47,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-iso-whey-zero-natural-908g-sin-sabor?_pos=10&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-iso-whey-zero-natural-908g-sin-sabor?_pos=4&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 46,
       "verdict": {
@@ -9008,7 +9972,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2268.0,
       "net_protein_grams": 1655.6,
       "cost_per_gram_clp": 56.17,
-      "permalink": "https://allnutrition.cl/products/whey-matrix-5-lb?_pos=7&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/whey-matrix-5-lb?_pos=7&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 45,
       "verdict": {
@@ -9056,7 +10020,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 780.2,
       "cost_per_gram_clp": 60.05,
-      "permalink": "https://www.mixgreen.cl/products/protein-isolate-prote-na-vegana-sabor-vainilla-2-lb-ultimate-nutrition?_pos=9&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/protein-isolate-prote-na-vegana-sabor-vainilla-2-lb-ultimate-nutrition?_pos=9&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 45,
       "verdict": {
@@ -9095,6 +10059,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "OneNutrition",
+      "title": "ISO HD 90 CFM (4.4 Lb) Amix",
+      "price": 104990.0,
+      "original_price": 109990.0,
+      "discount_pct": 4.5,
+      "category": "isolate",
+      "weight_grams": 1995.8,
+      "net_protein_grams": 1716.4,
+      "cost_per_gram_clp": 61.17,
+      "permalink": "https://onenutrition.cl/products/iso-hd-90-cfm-4-4-lb-amix?_pos=9&_psq=iso+100&_psid=22bdb9219&_ss=e",
+      "available": true,
+      "value_score": 45,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($61.17 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 45,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 104990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "GlobalNutrition",
       "title": "BioTechUSA 100% Pure Whey 2000 g | 71 Servicios · Proteína Whey · Recuperación Muscular",
       "price": 94990.0,
@@ -9104,7 +10116,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1460.0,
       "cost_per_gram_clp": 65.06,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-2000-g-71-servicios-proteina-whey-recuperacion-muscular?_pos=2&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-2000-g-71-servicios-proteina-whey-recuperacion-muscular?_pos=5&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 45,
       "verdict": {
@@ -9158,7 +10170,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2109.2,
       "net_protein_grams": 1539.7,
       "cost_per_gram_clp": 69.49,
-      "permalink": "https://allnutrition.cl/products/100-whey-protein-cookies-and-cream-4-65-lb-on?_pos=10&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-protein-cookies-and-cream-4-65-lb-on?_pos=10&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 45,
       "verdict": {
@@ -9212,7 +10224,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1816.0,
       "net_protein_grams": 1561.8,
       "cost_per_gram_clp": 76.83,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-iso-whey-zero-1816-g-76-servicios-whey-isolate-sin-azucar-y-gluten?_pos=7&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-iso-whey-zero-1816-g-76-servicios-whey-isolate-sin-azucar-y-gluten?_pos=6&_psq=whey&_psid=3c2a6ca17&_ss=e",
       "available": true,
       "value_score": 45,
       "verdict": {
@@ -9266,7 +10278,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 360.0,
       "net_protein_grams": 262.8,
       "cost_per_gram_clp": 61.23,
-      "permalink": "https://www.mixgreen.cl/products/beta-alanina-360-gr-120-porciones?_pos=3&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/beta-alanina-360-gr-120-porciones?_pos=3&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 44,
       "verdict": {
@@ -9356,60 +10368,6 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "GlobalNutrition",
-      "title": "BioTechUSA 100% Pure Whey 900 g | 32 Servicios · Proteína Whey · Recuperación Muscular",
-      "price": 52990.0,
-      "original_price": 58990.0,
-      "discount_pct": 10.2,
-      "category": "whey",
-      "weight_grams": 900.0,
-      "net_protein_grams": 657.0,
-      "cost_per_gram_clp": 80.65,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-908-g-32-servicios-proteina-whey-recuperacion-muscular?_pos=3&_psq=whey&_psid=f6e6e9750&_ss=e",
-      "available": true,
-      "value_score": 44,
-      "verdict": {
-        "status": "NO_CONVIENE",
-        "badge": "⚠️ Sobreprecio / Esperar",
-        "badge_color": "amber",
-        "action": "Esperar rebaja",
-        "reason": "Costo por gramo ($80.65 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
-        "value_score": 44,
-        "trust": {
-          "tier": "Tier A",
-          "brand_name": "BioTechUSA",
-          "trust_score": 91,
-          "certifications": [
-            "EFSA (Unión Europea)",
-            "ISO 22000",
-            "HACCP",
-            "GMP"
-          ],
-          "spiking_risk": "Muy Bajo",
-          "notes": "Fabricante europeo bajo estricta regulación de la EFSA. Caseína micelar pura sin rellenos."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier A",
-        "brand_name": "BioTechUSA",
-        "trust_score": 91,
-        "certifications": [
-          "EFSA (Unión Europea)",
-          "ISO 22000",
-          "HACCP",
-          "GMP"
-        ],
-        "spiking_risk": "Muy Bajo",
-        "notes": "Fabricante europeo bajo estricta regulación de la EFSA. Caseína micelar pura sin rellenos."
-      },
-      "price_change": {
-        "initial_price": 52990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
-      "source": "GlobalNutrition",
       "title": "BioTechUSA Beef Protein 500 g | 16 Servicios · Proteína Hidrolizada de Carne · Con L-Arginina",
       "price": 32990.0,
       "original_price": 39990.0,
@@ -9418,7 +10376,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 500.0,
       "net_protein_grams": 365.0,
       "cost_per_gram_clp": 90.38,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-beef-protein-500-g-16-servicios-proteina-hidrolizada-de-carne-con-l-arginina?_pos=7&_psq=casein&_psid=050838ce5&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-beef-protein-500-g-16-servicios-proteina-hidrolizada-de-carne-con-l-arginina?_pos=7&_psq=casein&_psid=6d296febb&_ss=e",
       "available": true,
       "value_score": 44,
       "verdict": {
@@ -9718,7 +10676,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1320.0,
       "net_protein_grams": 1135.2,
       "cost_per_gram_clp": 81.03,
-      "permalink": "https://allnutrition.cl/products/100-whey-protein-isolate-gf-2-91-lb?_pos=5&_psq=gold+standard&_psid=d2ca54871&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-protein-isolate-gf-2-91-lb?_pos=6&_psq=gold+standard&_psid=a5aaa47ff&_ss=e",
       "available": true,
       "value_score": 43,
       "verdict": {
@@ -9772,7 +10730,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 662.3,
       "cost_per_gram_clp": 55.64,
-      "permalink": "https://www.mixgreen.cl/products/women-whey-protein-frutos-del-bosque-2lb-foodtech?_pos=9&_psq=mutant+whey&_psid=5ffbd5c53&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/women-whey-protein-frutos-del-bosque-2lb-foodtech?_pos=8&_psq=mutant+whey&_psid=128db1d39&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -9820,7 +10778,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 662.3,
       "cost_per_gram_clp": 55.7,
-      "permalink": "https://www.mixgreen.cl/products/100-amino-proteina-whey-sabor-vainilla-2lb-foodtech?_pos=3&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/100-amino-proteina-whey-sabor-vainilla-2lb-foodtech?_pos=3&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -9955,6 +10913,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Metapure Whey Protein Isolate Zero Carb 4,4 lbs",
+      "price": 104990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "isolate",
+      "weight_grams": 1995.8,
+      "net_protein_grams": 1716.4,
+      "cost_per_gram_clp": 61.17,
+      "permalink": "https://byon.cl/products/metapure-whey-protein-isolate-zero-4lbs?_pos=6&_psq=isolate&_psid=18abc2296&_ss=e",
+      "available": true,
+      "value_score": 42,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($61.17 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 42,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 104990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "SuplementosAlMayor",
       "title": "PROTEINA ISOLATE 2 LB PEANUT BUTTER FINAFLEX",
       "price": 48090.0,
@@ -10012,7 +11018,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 780.2,
       "cost_per_gram_clp": 61.84,
-      "permalink": "https://www.mixgreen.cl/products/protein-isolate-proteina-vegana-sabor-chocolate-2-lb-ultimate-nutrition?_pos=3&_psq=isolate&_psid=fcea98770&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/protein-isolate-proteina-vegana-sabor-chocolate-2-lb-ultimate-nutrition?_pos=3&_psq=isolate&_psid=82ed198b2&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -10408,7 +11414,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1043.3,
       "net_protein_grams": 897.2,
       "cost_per_gram_clp": 75.78,
-      "permalink": "https://allnutrition.cl/products/isofit-2-3-lb?_pos=4&_psq=isolate&_psid=446532f3b&_ss=e",
+      "permalink": "https://allnutrition.cl/products/isofit-2-3-lb?_pos=4&_psq=isolate&_psid=d6a12dcc2&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -10456,7 +11462,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 997.9,
       "net_protein_grams": 728.5,
       "cost_per_gram_clp": 79.6,
-      "permalink": "https://allnutrition.cl/products/prostar-whey-raw-2-2-lb-ul?_pos=8&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/prostar-whey-raw-2-2-lb-ul?_pos=8&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -10556,7 +11562,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 662.3,
       "cost_per_gram_clp": 87.56,
-      "permalink": "https://allnutrition.cl/products/prostar-whey-2-lb-ul?_pos=3&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/prostar-whey-2-lb-ul?_pos=3&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -10597,6 +11603,56 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Prostar Whey Protein 2lbs Ultimate Nutrition",
+      "price": 62990.0,
+      "original_price": 72990.0,
+      "discount_pct": 13.7,
+      "category": "whey",
+      "weight_grams": 907.2,
+      "net_protein_grams": 662.3,
+      "cost_per_gram_clp": 95.11,
+      "permalink": "https://byon.cl/products/prostar-100-whey-ultimate-nutrition-2lbs?_pos=9&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 42,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($95.11 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 42,
+        "trust": {
+          "tier": "Tier B",
+          "brand_name": "Ultimate Nutrition",
+          "trust_score": 78,
+          "certifications": [
+            "cGMP (USA)",
+            "Historial 40 años"
+          ],
+          "spiking_risk": "Bajo",
+          "notes": "Línea ProStar con buena reputación histórica en pruebas de nitrógeno y laboratorio."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier B",
+        "brand_name": "Ultimate Nutrition",
+        "trust_score": 78,
+        "certifications": [
+          "cGMP (USA)",
+          "Historial 40 años"
+        ],
+        "spiking_risk": "Bajo",
+        "notes": "Línea ProStar con buena reputación histórica en pruebas de nitrógeno y laboratorio."
+      },
+      "price_change": {
+        "initial_price": 62990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "All Nutrition",
       "title": "Gold Standard, Optimum Nutrition Whey Protein 2 Lb",
       "price": 65990.0,
@@ -10606,7 +11662,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 662.3,
       "cost_per_gram_clp": 99.64,
-      "permalink": "https://allnutrition.cl/products/100-whey-protein-2lb-gold-standard?_pos=4&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-protein-2lb-gold-standard?_pos=4&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -10710,7 +11766,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 457.0,
       "net_protein_grams": 333.6,
       "cost_per_gram_clp": 107.88,
-      "permalink": "https://allnutrition.cl/products/bcaa-polvo-457-gr?_pos=8&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/bcaa-polvo-457-gr?_pos=8&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -10860,7 +11916,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 454.0,
       "net_protein_grams": 390.4,
       "cost_per_gram_clp": 115.24,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-iso-whey-zero-454-g-19-servicios-whey-isolate-sin-azucar-y-gluten?_pos=7&_psq=isolate&_psid=25175a66d&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-iso-whey-zero-454-g-19-servicios-whey-isolate-sin-azucar-y-gluten?_pos=6&_psq=isolate&_psid=565308b70&_ss=e",
       "available": true,
       "value_score": 42,
       "verdict": {
@@ -11051,6 +12107,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Gold Standar 100% Isolate 5 lbs",
+      "price": 135990.0,
+      "original_price": 149990.0,
+      "discount_pct": 9.3,
+      "category": "isolate",
+      "weight_grams": 2268.0,
+      "net_protein_grams": 1950.5,
+      "cost_per_gram_clp": 69.72,
+      "permalink": "https://byon.cl/products/gold-estandar-isolate-5-lbs-optimun-nutrition?_pos=6&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 41,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($69.72 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 41,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 135990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "T4T",
       "title": "EAA + Hydration - 390 grs / 30 servicios, sabores",
       "price": 28990.0,
@@ -11114,7 +12218,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 798.3,
       "net_protein_grams": 686.5,
       "cost_per_gram_clp": 110.69,
-      "permalink": "https://globalnutrition.cl/products/raw-nutrition-iso-protein-grass-fed-2-lb-25-servicios-whey-isolate-de-alta-calidad-proteina-pura?_pos=10&_psq=isolate&_psid=25175a66d&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/raw-nutrition-iso-protein-grass-fed-2-lb-25-servicios-whey-isolate-de-alta-calidad-proteina-pura?_pos=10&_psq=isolate&_psid=565308b70&_ss=e",
       "available": true,
       "value_score": 41,
       "verdict": {
@@ -11218,7 +12322,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 61.63,
-      "permalink": "https://winklernutrition.cl/products/isotech-protein-proteina-1-kg-28-porciones?_pos=8&_psq=isolate&_psid=becde1d30&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/isotech-protein-proteina-1-kg-28-porciones?_pos=8&_psq=isolate&_psid=d99ea8d5a&_ss=e",
       "available": true,
       "value_score": 40,
       "verdict": {
@@ -11318,7 +12422,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 743.9,
       "net_protein_grams": 639.8,
       "cost_per_gram_clp": 93.76,
-      "permalink": "https://allnutrition.cl/products/gold-standard-100-isolate-chocolate-bliss-gf-1-64-lb-on?_pos=9&_psq=gold+standard&_psid=d2ca54871&_ss=e",
+      "permalink": "https://allnutrition.cl/products/gold-standard-100-isolate-chocolate-bliss-gf-1-64-lb-on?_pos=9&_psq=gold+standard&_psid=a5aaa47ff&_ss=e",
       "available": true,
       "value_score": 40,
       "verdict": {
@@ -11372,7 +12476,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 716.7,
       "net_protein_grams": 616.4,
       "cost_per_gram_clp": 97.32,
-      "permalink": "https://allnutrition.cl/products/gold-standard-100-isolate-vainilla-gf-1-58-lb-on?_pos=7&_psq=gold+standard&_psid=d2ca54871&_ss=e",
+      "permalink": "https://allnutrition.cl/products/gold-standard-100-isolate-vainilla-gf-1-58-lb-on?_pos=7&_psq=gold+standard&_psid=a5aaa47ff&_ss=e",
       "available": true,
       "value_score": 40,
       "verdict": {
@@ -11426,7 +12530,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 648.6,
       "net_protein_grams": 557.8,
       "cost_per_gram_clp": 138.02,
-      "permalink": "https://allnutrition.cl/products/iso-100-hydrolized-1-43-lb-dm?_pos=8&_psq=isolate&_psid=446532f3b&_ss=e",
+      "permalink": "https://allnutrition.cl/products/iso-100-hydrolized-1-43-lb-dm?_pos=10&_psq=isolate&_psid=d6a12dcc2&_ss=e",
       "available": true,
       "value_score": 40,
       "verdict": {
@@ -11476,7 +12580,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 616.9,
       "net_protein_grams": 530.5,
       "cost_per_gram_clp": 145.13,
-      "permalink": "https://allnutrition.cl/products/iso-100-hydrolized-1-36-lb-dymatize?_pos=3&_psq=iso+100&_psid=9e141c7b0&_ss=e",
+      "permalink": "https://allnutrition.cl/products/iso-100-hydrolized-1-36-lb-dymatize?_pos=3&_psq=iso+100&_psid=de53a9fd3&_ss=e",
       "available": true,
       "value_score": 40,
       "verdict": {
@@ -11670,7 +12774,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 870.9,
       "net_protein_grams": 635.8,
       "cost_per_gram_clp": 76.19,
-      "permalink": "https://allnutrition.cl/products/carnebolic-30-serv-proteina-carne-1?_pos=10&_psq=caseina&_psid=3f75a9b07&_ss=e",
+      "permalink": "https://allnutrition.cl/products/carnebolic-30-serv-proteina-carne-1?_pos=9&_psq=caseina&_psid=7419255fe&_ss=e",
       "available": true,
       "value_score": 39,
       "verdict": {
@@ -11720,7 +12824,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 839.1,
       "net_protein_grams": 612.5,
       "cost_per_gram_clp": 79.09,
-      "permalink": "https://allnutrition.cl/products/carnebolic-30-serv-proteina-carne?_pos=5&_psq=caseina&_psid=3f75a9b07&_ss=e",
+      "permalink": "https://allnutrition.cl/products/carnebolic-30-serv-proteina-carne?_pos=4&_psq=caseina&_psid=7419255fe&_ss=e",
       "available": true,
       "value_score": 39,
       "verdict": {
@@ -11770,7 +12874,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 811.9,
       "net_protein_grams": 592.7,
       "cost_per_gram_clp": 81.73,
-      "permalink": "https://allnutrition.cl/products/carnebolic-30-serv-vainilla?_pos=3&_psq=caseina&_psid=3f75a9b07&_ss=e",
+      "permalink": "https://allnutrition.cl/products/carnebolic-30-serv-vainilla?_pos=3&_psq=caseina&_psid=7419255fe&_ss=e",
       "available": true,
       "value_score": 39,
       "verdict": {
@@ -11861,6 +12965,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "All Nutrition",
+      "title": "Glucerna (850 gr)",
+      "price": 33790.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": 850.0,
+      "net_protein_grams": 620.5,
+      "cost_per_gram_clp": 54.46,
+      "permalink": "https://allnutrition.cl/products/glucerna-vainilla-850g-abbott?_pos=7&_psq=caseina&_psid=7419255fe&_ss=e",
+      "available": true,
+      "value_score": 38,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($54.46 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 38,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 33790.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "Winkler Nutrition",
       "title": "Whey Pro Complex-Proteína 500 g - 15 porciones",
       "price": 19990.0,
@@ -11870,7 +13022,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 500.0,
       "net_protein_grams": 365.0,
       "cost_per_gram_clp": 54.77,
-      "permalink": "https://winklernutrition.cl/products/proteina-whey-pro-complex-multi-fase-500-grs?_pos=7&_psq=whey&_psid=09647f0e0&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-whey-pro-complex-multi-fase-500-grs?_pos=4&_psq=whey&_psid=793eab25a&_ss=e",
       "available": true,
       "value_score": 38,
       "verdict": {
@@ -11918,7 +13070,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 952.5,
       "net_protein_grams": 819.1,
       "cost_per_gram_clp": 91.55,
-      "permalink": "https://allnutrition.cl/products/isofit-2-1-lb-vainilla-cream-nutrex?_pos=10&_psq=isolate&_psid=446532f3b&_ss=e",
+      "permalink": "https://allnutrition.cl/products/isofit-2-1-lb-vainilla-cream-nutrex?_pos=9&_psq=isolate&_psid=d6a12dcc2&_ss=e",
       "available": true,
       "value_score": 38,
       "verdict": {
@@ -11966,7 +13118,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 730.0,
       "net_protein_grams": 627.8,
       "cost_per_gram_clp": 93.74,
-      "permalink": "https://www.mixgreen.cl/products/iso-100-proteina-whey-sabor-fruity-pebbles-730g-dymatize?_pos=4&_psq=gold+standard&_psid=5c2eaebda&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/iso-100-proteina-whey-sabor-fruity-pebbles-730g-dymatize?_pos=3&_psq=gold+standard&_psid=8d5b9a5fa&_ss=e",
       "available": true,
       "value_score": 38,
       "verdict": {
@@ -12016,7 +13168,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 616.9,
       "net_protein_grams": 530.5,
       "cost_per_gram_clp": 93.97,
-      "permalink": "https://www.mixgreen.cl/products/iso-100-proteina-capuccino-1-36lb-dymatize-nutrition?_pos=7&_psq=gold+standard&_psid=5c2eaebda&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/iso-100-proteina-capuccino-1-36lb-dymatize-nutrition?_pos=5&_psq=gold+standard&_psid=8d5b9a5fa&_ss=e",
       "available": true,
       "value_score": 38,
       "verdict": {
@@ -12166,7 +13318,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 839.1,
       "net_protein_grams": 612.5,
       "cost_per_gram_clp": 107.74,
-      "permalink": "https://allnutrition.cl/products/100-whey-protein-cookies-and-cream-1-85-lb-on?_pos=9&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/100-whey-protein-cookies-and-cream-1-85-lb-on?_pos=9&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 38,
       "verdict": {
@@ -12360,6 +13512,54 @@ window.CYBER_DEALS_DATA = {
         "diff_clp": -1180.0,
         "diff_pct": -2.4,
         "status": "BAJO"
+      }
+    },
+    {
+      "source": "MixGreen",
+      "title": "BCAA 12000 Polvo, Aminoácidos, 457 gr, Fruit Punch",
+      "price": 30890.0,
+      "original_price": 39990.0,
+      "discount_pct": 22.8,
+      "category": "default",
+      "weight_grams": 457.0,
+      "net_protein_grams": 333.6,
+      "cost_per_gram_clp": 92.6,
+      "permalink": "https://www.mixgreen.cl/products/bcaa-12000-polvo-aminoacidos-457-gr-fruit-punch-ultimate-nutrition?_pos=10&_psq=eaa&_psid=70925444d&_ss=e",
+      "available": true,
+      "value_score": 37,
+      "verdict": {
+        "status": "INFLADO",
+        "badge": "❌ Falsa Oferta (Precio Inflado)",
+        "badge_color": "rose",
+        "action": "No comprar",
+        "reason": "Muestra un supuesto descuento del 22.8%, pero su costo real por gramo ($92.6) sigue siendo excesivo.",
+        "value_score": 37,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 30890.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
       }
     },
     {
@@ -12607,6 +13807,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Isopure Zero Carb Protein 4.5 lb",
+      "price": 126990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "isolate",
+      "weight_grams": 2041.2,
+      "net_protein_grams": 1755.4,
+      "cost_per_gram_clp": 72.34,
+      "permalink": "https://byon.cl/products/isopure-zero-carb-protein-45-lb?_pos=7&_psq=isolate&_psid=18abc2296&_ss=e",
+      "available": true,
+      "value_score": 36,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($72.34 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 36,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 126990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "SuplementosAlMayor",
       "title": "Proteina Clear Whey Isolate 400 G Cucumber Mint Ostrovit",
       "price": 25590.0,
@@ -12668,7 +13916,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1720.0,
       "cost_per_gram_clp": 76.74,
-      "permalink": "https://winklernutrition.cl/products/proteina-hidrolizada-iso-win-2-kg?_pos=8&_psq=caseina&_psid=df5174f0e&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-hidrolizada-iso-win-2-kg?_pos=8&_psq=caseina&_psid=76ac520a5&_ss=e",
       "available": true,
       "value_score": 36,
       "verdict": {
@@ -12766,7 +14014,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 357.0,
       "net_protein_grams": 260.6,
       "cost_per_gram_clp": 101.27,
-      "permalink": "https://allnutrition.cl/products/new-amino-recovery-plus-357gr-fruit-punch-sl?_pos=5&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/new-amino-recovery-plus-357gr-fruit-punch-sl?_pos=5&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 36,
       "verdict": {
@@ -12814,7 +14062,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 453.6,
       "net_protein_grams": 331.1,
       "cost_per_gram_clp": 125.01,
-      "permalink": "https://allnutrition.cl/products/prostar-whey-1-lb-ul-proteina-whey?_pos=5&_psq=whey&_psid=c7ad9468c&_ss=e",
+      "permalink": "https://allnutrition.cl/products/prostar-whey-1-lb-ul-proteina-whey?_pos=5&_psq=whey&_psid=9e5f27cca&_ss=e",
       "available": true,
       "value_score": 36,
       "verdict": {
@@ -12912,7 +14160,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1816.0,
       "net_protein_grams": 1325.7,
       "cost_per_gram_clp": 64.11,
-      "permalink": "https://globalnutrition.cl/products/bio-beef-protein-1816g-60-serv?_pos=4&_psq=caseina&_psid=f44519e33&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/bio-beef-protein-1816g-60-serv?_pos=4&_psq=caseina&_psid=934c4a824&_ss=e",
       "available": true,
       "value_score": 35,
       "verdict": {
@@ -12945,56 +14193,6 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 84990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
-      "source": "All Nutrition",
-      "title": "TROPHIX 2 LB, SYNTRAX",
-      "price": 44990.0,
-      "original_price": null,
-      "discount_pct": 0.0,
-      "category": "default",
-      "weight_grams": 907.2,
-      "net_protein_grams": 662.3,
-      "cost_per_gram_clp": 67.93,
-      "permalink": "https://allnutrition.cl/products/trophix-2-lb-syntrax?_pos=8&_psq=caseina&_psid=3f75a9b07&_ss=e",
-      "available": true,
-      "value_score": 35,
-      "verdict": {
-        "status": "NO_CONVIENE",
-        "badge": "⚠️ Sobreprecio / Esperar",
-        "badge_color": "amber",
-        "action": "Esperar rebaja",
-        "reason": "Costo por gramo ($67.93 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
-        "value_score": 35,
-        "trust": {
-          "tier": "Tier B",
-          "brand_name": "Syntrax",
-          "trust_score": 76,
-          "certifications": [
-            "Promina Whey",
-            "cGMP (USA)"
-          ],
-          "spiking_risk": "Bajo",
-          "notes": "Proteína estadounidense con tecnología Promina y buena biodisponibilidad."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier B",
-        "brand_name": "Syntrax",
-        "trust_score": 76,
-        "certifications": [
-          "Promina Whey",
-          "cGMP (USA)"
-        ],
-        "spiking_risk": "Bajo",
-        "notes": "Proteína estadounidense con tecnología Promina y buena biodisponibilidad."
-      },
-      "price_change": {
-        "initial_price": 44990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -13193,16 +14391,16 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
-      "source": "GlobalNutrition",
-      "title": "BioTechUSA 100% Pure Whey Natural 400g Sin Sabor | Proteína de Suero de Leche",
-      "price": 31990.0,
-      "original_price": null,
-      "discount_pct": 0.0,
-      "category": "whey",
-      "weight_grams": 400.0,
-      "net_protein_grams": 292.0,
-      "cost_per_gram_clp": 109.55,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-100-pure-whey-natural-400g-sin-sabor-proteina-de-suero-de-leche?_pos=5&_psq=whey&_psid=f6e6e9750&_ss=e",
+      "source": "OneNutrition",
+      "title": "BCAA 12.000 (457 Gr) ULTIMATE NUTRITION",
+      "price": 36990.0,
+      "original_price": 39990.0,
+      "discount_pct": 7.5,
+      "category": "default",
+      "weight_grams": 457.0,
+      "net_protein_grams": 333.6,
+      "cost_per_gram_clp": 110.88,
+      "permalink": "https://onenutrition.cl/products/bcaa-12-000-ultimate-nutrition?_pos=3&_psq=eaa&_psid=60fa4ceb6&_ss=e",
       "available": true,
       "value_score": 35,
       "verdict": {
@@ -13210,37 +14408,33 @@ window.CYBER_DEALS_DATA = {
         "badge": "⚠️ Sobreprecio / Esperar",
         "badge_color": "amber",
         "action": "Esperar rebaja",
-        "reason": "Costo por gramo ($109.55 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "reason": "Costo por gramo ($110.88 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
         "value_score": 35,
         "trust": {
-          "tier": "Tier A",
-          "brand_name": "BioTechUSA",
-          "trust_score": 91,
+          "tier": "Tier B",
+          "brand_name": "Ultimate Nutrition",
+          "trust_score": 78,
           "certifications": [
-            "EFSA (Unión Europea)",
-            "ISO 22000",
-            "HACCP",
-            "GMP"
+            "cGMP (USA)",
+            "Historial 40 años"
           ],
-          "spiking_risk": "Muy Bajo",
-          "notes": "Fabricante europeo bajo estricta regulación de la EFSA. Caseína micelar pura sin rellenos."
+          "spiking_risk": "Bajo",
+          "notes": "Línea ProStar con buena reputación histórica en pruebas de nitrógeno y laboratorio."
         }
       },
       "brand_trust": {
-        "tier": "Tier A",
-        "brand_name": "BioTechUSA",
-        "trust_score": 91,
+        "tier": "Tier B",
+        "brand_name": "Ultimate Nutrition",
+        "trust_score": 78,
         "certifications": [
-          "EFSA (Unión Europea)",
-          "ISO 22000",
-          "HACCP",
-          "GMP"
+          "cGMP (USA)",
+          "Historial 40 años"
         ],
-        "spiking_risk": "Muy Bajo",
-        "notes": "Fabricante europeo bajo estricta regulación de la EFSA. Caseína micelar pura sin rellenos."
+        "spiking_risk": "Bajo",
+        "notes": "Línea ProStar con buena reputación histórica en pruebas de nitrógeno y laboratorio."
       },
       "price_change": {
-        "initial_price": 31990.0,
+        "initial_price": 36990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -13256,7 +14450,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 2000.0,
       "net_protein_grams": 1460.0,
       "cost_per_gram_clp": 68.49,
-      "permalink": "https://winklernutrition.cl/products/proteina-whey-pro-win-2-kg?_pos=6&_psq=whey&_psid=09647f0e0&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-whey-pro-win-2-kg?_pos=1&_psq=whey&_psid=793eab25a&_ss=e",
       "available": true,
       "value_score": 34,
       "verdict": {
@@ -13396,6 +14590,54 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "GlobalNutrition",
+      "title": "BioTech USA Hydro Whey Zero 1.816 kg | Proteína Whey Hidrolizada 82 Servicios",
+      "price": 109990.0,
+      "original_price": 119990.0,
+      "discount_pct": 8.3,
+      "category": "whey",
+      "weight_grams": 1816.0,
+      "net_protein_grams": 1325.7,
+      "cost_per_gram_clp": 82.97,
+      "permalink": "https://globalnutrition.cl/products/bio-hydro-whey-zero-1816g-82-serv?_pos=9&_psq=whey&_psid=3c2a6ca17&_ss=e",
+      "available": true,
+      "value_score": 34,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($82.97 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 34,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 109990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "GlobalNutrition",
       "title": "Nutriversum BCAA 2:1:1 Aminoácidos Ramificados 360 g | 60 Servicios · 6g por Toma",
       "price": 25990.0,
       "original_price": 30990.0,
@@ -13404,7 +14646,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 360.0,
       "net_protein_grams": 262.8,
       "cost_per_gram_clp": 98.9,
-      "permalink": "https://globalnutrition.cl/products/nutriversum-bcaa-2-1-1-360g-60-servicios?_pos=6&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/nutriversum-bcaa-2-1-1-360g-60-servicios?_pos=5&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 34,
       "verdict": {
@@ -13437,6 +14679,54 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 25990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "100% PURE WHEY NATURAL 1 KG BIOTECH",
+      "price": 49990.0,
+      "original_price": 52990.0,
+      "discount_pct": 5.7,
+      "category": "whey",
+      "weight_grams": 1000.0,
+      "net_protein_grams": 730.0,
+      "cost_per_gram_clp": 68.48,
+      "permalink": "https://onenutrition.cl/products/100-pure-whey-natural-1-kg-biotech?_pos=10&_psq=mutant+whey&_psid=1515ed1b7&_ss=e",
+      "available": true,
+      "value_score": 33,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($68.48 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 33,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 49990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -13500,7 +14790,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 500.0,
       "net_protein_grams": 365.0,
       "cost_per_gram_clp": 82.16,
-      "permalink": "https://globalnutrition.cl/products/nutriversum-bcaa-2-1-1-500g-83-servicios?_pos=3&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/nutriversum-bcaa-2-1-1-500g-83-servicios?_pos=3&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 33,
       "verdict": {
@@ -13548,7 +14838,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 500.0,
       "net_protein_grams": 365.0,
       "cost_per_gram_clp": 82.16,
-      "permalink": "https://globalnutrition.cl/products/nutriversum-bcaa-glutamina-500g-83-servicios?_pos=7&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/nutriversum-bcaa-glutamina-500g-83-servicios?_pos=7&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 33,
       "verdict": {
@@ -13596,7 +14886,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 73.77,
-      "permalink": "https://www.mixgreen.cl/products/nutriprotein-proteina-whey-colageno-biotina-sabor-natural-30-porciones-1kg?_pos=10&_psq=casein&_psid=feba06aba&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/nutriprotein-proteina-whey-colageno-biotina-sabor-natural-30-porciones-1kg?_pos=9&_psq=casein&_psid=a14038a16&_ss=e",
       "available": true,
       "value_score": 32,
       "verdict": {
@@ -13683,6 +14973,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Isopure Zero Carb Protein 3 lb",
+      "price": 94990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "isolate",
+      "weight_grams": 1360.8,
+      "net_protein_grams": 1170.3,
+      "cost_per_gram_clp": 81.17,
+      "permalink": "https://byon.cl/products/isopure-zero-carb-protein-3lb?_pos=9&_psq=isolate&_psid=18abc2296&_ss=e",
+      "available": true,
+      "value_score": 32,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($81.17 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 32,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 94990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "All Nutrition",
       "title": "Whey Matrix, Sportlab Whey Protein 2Lb",
       "price": 53990.0,
@@ -13692,7 +15030,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 907.2,
       "net_protein_grams": 662.3,
       "cost_per_gram_clp": 81.52,
-      "permalink": "https://allnutrition.cl/products/whey-matrix-2-lb?_pos=6&_psq=casein&_psid=a2aa059e5&_ss=e",
+      "permalink": "https://allnutrition.cl/products/whey-matrix-2-lb?_pos=6&_psq=casein&_psid=a21607596&_ss=e",
       "available": true,
       "value_score": 32,
       "verdict": {
@@ -13740,7 +15078,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1918.7,
       "net_protein_grams": 1650.1,
       "cost_per_gram_clp": 81.81,
-      "permalink": "https://allnutrition.cl/products/isopure-zero-carb-protein-4-5-lb?_pos=7&_psq=iso+100&_psid=9e141c7b0&_ss=e",
+      "permalink": "https://allnutrition.cl/products/isopure-zero-carb-protein-4-5-lb?_pos=7&_psq=iso+100&_psid=de53a9fd3&_ss=e",
       "available": true,
       "value_score": 32,
       "verdict": {
@@ -13788,7 +15126,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 860.0,
       "cost_per_gram_clp": 87.2,
-      "permalink": "https://winklernutrition.cl/products/proteina-hidrolizada-iso-win-1-kg?_pos=9&_psq=casein&_psid=33e605d34&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-hidrolizada-iso-win-1-kg?_pos=10&_psq=casein&_psid=bcdc767cd&_ss=e",
       "available": true,
       "value_score": 32,
       "verdict": {
@@ -13836,7 +15174,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1156.7,
       "net_protein_grams": 994.8,
       "cost_per_gram_clp": 97.5,
-      "permalink": "https://allnutrition.cl/products/isopure-zero-carb-protein-3-lb?_pos=4&_psq=iso+100&_psid=9e141c7b0&_ss=e",
+      "permalink": "https://allnutrition.cl/products/isopure-zero-carb-protein-3-lb?_pos=4&_psq=iso+100&_psid=de53a9fd3&_ss=e",
       "available": true,
       "value_score": 32,
       "verdict": {
@@ -13875,6 +15213,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "GlobalNutrition",
+      "title": "4Active Whey Protein 840 g | 30 Servicios · 22g Proteína · Recuperación Muscular Diaria",
+      "price": 39990.0,
+      "original_price": 44990.0,
+      "discount_pct": 11.1,
+      "category": "whey",
+      "weight_grams": 840.0,
+      "net_protein_grams": 613.2,
+      "cost_per_gram_clp": 65.22,
+      "permalink": "https://globalnutrition.cl/products/4active-whey-protein-840g-30-servicios?_pos=7&_psq=whey&_psid=3c2a6ca17&_ss=e",
+      "available": true,
+      "value_score": 31,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($65.22 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 31,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "4Active",
+          "trust_score": 52,
+          "certifications": [
+            "Sin sellos de calidad internacional"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "Blend económico local; carece de certificación de pureza por laboratorios externos."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "4Active",
+        "trust_score": 52,
+        "certifications": [
+          "Sin sellos de calidad internacional"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "Blend económico local; carece de certificación de pureza por laboratorios externos."
+      },
+      "price_change": {
+        "initial_price": 29990.0,
+        "diff_clp": 10000.0,
+        "diff_pct": 33.3,
+        "status": "SUBIO"
+      }
+    },
+    {
       "source": "MixGreen",
       "title": "Proteina Whey, Sabor Vainilla, 1kg",
       "price": 53290.0,
@@ -13884,7 +15270,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 73.0,
-      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-vainilla-1kg-nine9-brands?_pos=2&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-vainilla-1kg-nine9-brands?_pos=2&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 31,
       "verdict": {
@@ -13932,7 +15318,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 73.0,
-      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-cacao-1kg-nine9-brands?_pos=1&_psq=mutant+whey&_psid=5ffbd5c53&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-cacao-1kg-nine9-brands?_pos=1&_psq=mutant+whey&_psid=128db1d39&_ss=e",
       "available": true,
       "value_score": 31,
       "verdict": {
@@ -13980,7 +15366,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 73.0,
-      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-natural-1kg-nine9-brands?_pos=2&_psq=mutant+whey&_psid=5ffbd5c53&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-natural-1kg-nine9-brands?_pos=5&_psq=mutant+whey&_psid=128db1d39&_ss=e",
       "available": true,
       "value_score": 31,
       "verdict": {
@@ -14028,7 +15414,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 735.0,
       "net_protein_grams": 632.1,
       "cost_per_gram_clp": 79.72,
-      "permalink": "https://www.mixgreen.cl/products/isolate-protein-prote-na-de-suero-vainilla-735g-strive?_pos=8&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/isolate-protein-prote-na-de-suero-vainilla-735g-strive?_pos=8&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 31,
       "verdict": {
@@ -14076,7 +15462,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 457.0,
       "net_protein_grams": 333.6,
       "cost_per_gram_clp": 107.58,
-      "permalink": "https://www.mixgreen.cl/products/bcaa-12000-polvo-aminoacidos-457-gr-sandia?_pos=9&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/bcaa-12000-polvo-aminoacidos-457-gr-sandia?_pos=9&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 31,
       "verdict": {
@@ -14268,7 +15654,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 1000.0,
       "net_protein_grams": 730.0,
       "cost_per_gram_clp": 82.18,
-      "permalink": "https://winklernutrition.cl/products/proteina-whey-pro-win-1-kg?_pos=5&_psq=whey&_psid=09647f0e0&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-whey-pro-win-1-kg?_pos=2&_psq=whey&_psid=793eab25a&_ss=e",
       "available": true,
       "value_score": 30,
       "verdict": {
@@ -14316,7 +15702,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 350.0,
       "net_protein_grams": 262.5,
       "cost_per_gram_clp": 129.49,
-      "permalink": "https://globalnutrition.cl/products/eaa-zero-biotechusa-350-grs?_pos=2&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/eaa-zero-biotechusa-350-grs?_pos=2&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 30,
       "verdict": {
@@ -14364,7 +15750,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 840.0,
       "net_protein_grams": 722.4,
       "cost_per_gram_clp": 76.12,
-      "permalink": "https://winklernutrition.cl/products/proteina-iso-bariatrix-840-grs?_pos=7&_psq=iso+100&_psid=1ac477880&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-iso-bariatrix-840-grs?_pos=7&_psq=iso+100&_psid=c71f584e0&_ss=e",
       "available": true,
       "value_score": 28,
       "verdict": {
@@ -14412,7 +15798,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 700.0,
       "net_protein_grams": 602.0,
       "cost_per_gram_clp": 89.68,
-      "permalink": "https://www.mixgreen.cl/products/isolate-protein-prote-na-de-suero-sin-sabor-700-gr-strive?_pos=1&_psq=isolate&_psid=fcea98770&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/isolate-protein-prote-na-de-suero-sin-sabor-700-gr-strive?_pos=1&_psq=isolate&_psid=82ed198b2&_ss=e",
       "available": true,
       "value_score": 28,
       "verdict": {
@@ -14451,6 +15837,54 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "OneNutrition",
+      "title": "100% Isolate Protein (700 Gr) Strive",
+      "price": 54990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "isolate",
+      "weight_grams": 700.0,
+      "net_protein_grams": 602.0,
+      "cost_per_gram_clp": 91.35,
+      "permalink": "https://onenutrition.cl/products/100-isolate-protein-700-gr-strive?_pos=10&_psq=isolate&_psid=3e01de5fa&_ss=e",
+      "available": true,
+      "value_score": 28,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($91.35 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 28,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 54990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "MixGreen",
       "title": "L-Lisina 100% Puro, 454 g",
       "price": 24790.0,
@@ -14460,7 +15894,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 454.0,
       "net_protein_grams": 331.4,
       "cost_per_gram_clp": 74.8,
-      "permalink": "https://www.mixgreen.cl/products/10738-l-lisina-100-puro-454-g-now?_pos=4&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/10738-l-lisina-100-puro-454-g-now?_pos=4&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 26,
       "verdict": {
@@ -14508,7 +15942,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 600.0,
       "net_protein_grams": 438.0,
       "cost_per_gram_clp": 75.32,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-bcaas-600-grs?_pos=2&_psq=eaa&_psid=492871d0b&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-bcaas-600-grs?_pos=2&_psq=eaa&_psid=b34e61ae5&_ss=e",
       "available": true,
       "value_score": 26,
       "verdict": {
@@ -14604,7 +16038,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 660.0,
       "net_protein_grams": 481.8,
       "cost_per_gram_clp": 82.71,
-      "permalink": "https://www.mixgreen.cl/products/nutriprotein-proteina-whey-sin-sabor-20-porciones-660g-nutrifoods?_pos=8&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/nutriprotein-proteina-whey-sin-sabor-20-porciones-660g-nutrifoods?_pos=8&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 26,
       "verdict": {
@@ -14652,7 +16086,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 450.0,
       "net_protein_grams": 337.5,
       "cost_per_gram_clp": 88.86,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-esenciales-eaas-electrolitos-450-grs?_pos=1&_psq=eaa&_psid=492871d0b&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-esenciales-eaas-electrolitos-450-grs?_pos=1&_psq=eaa&_psid=b34e61ae5&_ss=e",
       "available": true,
       "value_score": 26,
       "verdict": {
@@ -14940,7 +16374,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": 457.0,
       "net_protein_grams": 333.6,
       "cost_per_gram_clp": 106.68,
-      "permalink": "https://www.mixgreen.cl/products/bcaa-powder-12000-aminoacidos-en-polvo-sabor-uva-457-gr-ultimate-nutrition?_pos=6&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/bcaa-powder-12000-aminoacidos-en-polvo-sabor-uva-457-gr-ultimate-nutrition?_pos=7&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 26,
       "verdict": {
@@ -14979,6 +16413,102 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
+      "source": "Byon",
+      "title": "Hydo Bcaa 400 grs",
+      "price": 32990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": 400.0,
+      "net_protein_grams": 292.0,
+      "cost_per_gram_clp": 112.98,
+      "permalink": "https://byon.cl/products/hydro-bcaa-400-grs-prosupps?_pos=3&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 26,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($112.98 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 26,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 32990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Ami-NO Express 440 grs Aminoacidos",
+      "price": 36990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": 440.0,
+      "net_protein_grams": 321.2,
+      "cost_per_gram_clp": 115.16,
+      "permalink": "https://byon.cl/products/ami-no-express-440-grs-aminoacidos?_pos=4&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 26,
+      "verdict": {
+        "status": "NO_CONVIENE",
+        "badge": "⚠️ Sobreprecio / Esperar",
+        "badge_color": "amber",
+        "action": "Esperar rebaja",
+        "reason": "Costo por gramo ($115.16 CLP/g) elevado para este Cyber. Conviene buscar marcas en Tier A o formato de 5 Lb.",
+        "value_score": 26,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 36990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
       "source": "All Nutrition",
       "title": "GOLD STANDARD 100% WHEY 310 GR, OPTIMUM NUTRITION",
       "price": 32990.0,
@@ -14988,7 +16518,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/gold-standard-100-whey-310-gr-optimum-nutrition?_pos=4&_psq=gold+standard&_psid=d2ca54871&_ss=e",
+      "permalink": "https://allnutrition.cl/products/gold-standard-100-whey-310-gr-optimum-nutrition?_pos=4&_psq=gold+standard&_psid=a5aaa47ff&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15042,7 +16572,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/sachet-gold-standard-100-whey-protein-31-gr-on?_pos=10&_psq=gold+standard&_psid=d2ca54871&_ss=e",
+      "permalink": "https://allnutrition.cl/products/sachet-gold-standard-100-whey-protein-31-gr-on?_pos=10&_psq=gold+standard&_psid=a5aaa47ff&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15096,7 +16626,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/eaa-hydration-30-serv-nutrex?_pos=1&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/eaa-hydration-30-serv-nutrex?_pos=1&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15144,7 +16674,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/amino-2222-320-tabs?_pos=2&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/amino-2222-320-tabs?_pos=2&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15192,7 +16722,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/amino-2222-160-tabs?_pos=3&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/amino-2222-160-tabs?_pos=3&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15240,7 +16770,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/amino-2002-100-tabs-aminoacido?_pos=4&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/amino-2002-100-tabs-aminoacido?_pos=4&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15288,7 +16818,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/bcaa-6000-30-serv?_pos=6&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/bcaa-6000-30-serv?_pos=6&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15336,7 +16866,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/bcaa-500-mg?_pos=7&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/bcaa-500-mg?_pos=7&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15384,7 +16914,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/bcaa-1000-200-caps-aminoacido?_pos=9&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/bcaa-1000-200-caps-aminoacido?_pos=9&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15438,7 +16968,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://allnutrition.cl/products/bcaa-polvo-228-gr-aminoacido?_pos=10&_psq=eaa&_psid=3c35ea357&_ss=e",
+      "permalink": "https://allnutrition.cl/products/bcaa-polvo-228-gr-aminoacido?_pos=10&_psq=eaa&_psid=cd7ba55c5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15480,54 +17010,6 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "Winkler Nutrition",
-      "title": "Whey Pro Win-Proteína Sachet 1 Und",
-      "price": 2690.0,
-      "original_price": null,
-      "discount_pct": 0.0,
-      "category": "whey",
-      "weight_grams": null,
-      "net_protein_grams": null,
-      "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/proteina-sachet-whey-pro-win-33-grs?_pos=6&_psq=caseina&_psid=df5174f0e&_ss=e",
-      "available": true,
-      "value_score": 0,
-      "verdict": {
-        "status": "SIN_DATOS",
-        "badge": "⚠️ Sin peso claro",
-        "badge_color": "gray",
-        "action": "Verificar ficha",
-        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
-        "value_score": 0,
-        "trust": {
-          "tier": "Tier C",
-          "brand_name": "Marca No Auditada",
-          "trust_score": 55,
-          "certifications": [
-            "Sin sellos auditados"
-          ],
-          "spiking_risk": "Medio / Alto",
-          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier C",
-        "brand_name": "Marca No Auditada",
-        "trust_score": 55,
-        "certifications": [
-          "Sin sellos auditados"
-        ],
-        "spiking_risk": "Medio / Alto",
-        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-      },
-      "price_change": {
-        "initial_price": 2690.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
-      "source": "Winkler Nutrition",
       "title": "Whey Pro Win-Proteína Pack Sachet 7 Und",
       "price": 17990.0,
       "original_price": null,
@@ -15536,7 +17018,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/pack-7-proteina-whey-pro-win-33-grs?_pos=9&_psq=caseina&_psid=df5174f0e&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/pack-7-proteina-whey-pro-win-33-grs?_pos=6&_psq=whey&_psid=793eab25a&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15576,6 +17058,54 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "Winkler Nutrition",
+      "title": "Whey Pro Win-Proteína Sachet 1 Und",
+      "price": 2690.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "whey",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://winklernutrition.cl/products/proteina-sachet-whey-pro-win-33-grs?_pos=7&_psq=whey&_psid=793eab25a&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 2690.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Winkler Nutrition",
       "title": "ISO Win - 26,2g de Proteína Aislada e hidrolizada- Sachet 30g",
       "price": 3590.0,
       "original_price": null,
@@ -15584,7 +17114,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/proteina-sachet-iso-win-30-grs?_pos=5&_psq=isolate&_psid=becde1d30&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/proteina-sachet-iso-win-30-grs?_pos=5&_psq=isolate&_psid=d99ea8d5a&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15632,7 +17162,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/pack-7-proteina-hidrolizada-iso-win-30-grs?_pos=10&_psq=isolate&_psid=becde1d30&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/pack-7-proteina-hidrolizada-iso-win-30-grs?_pos=10&_psq=isolate&_psid=d99ea8d5a&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15680,7 +17210,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-beta-alanina-300-grs?_pos=3&_psq=eaa&_psid=492871d0b&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-beta-alanina-300-grs?_pos=3&_psq=eaa&_psid=b34e61ae5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15728,7 +17258,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-tirosina-120-capsulas?_pos=4&_psq=eaa&_psid=492871d0b&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-tirosina-120-capsulas?_pos=4&_psq=eaa&_psid=b34e61ae5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15776,7 +17306,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-triptofano-60-capsulas?_pos=5&_psq=eaa&_psid=492871d0b&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-triptofano-60-capsulas?_pos=5&_psq=eaa&_psid=b34e61ae5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15816,54 +17346,6 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "Winkler Nutrition",
-      "title": "THOR L-Arginina 240 cápsulas- 60 porciones",
-      "price": 30990.0,
-      "original_price": null,
-      "discount_pct": 0.0,
-      "category": "default",
-      "weight_grams": null,
-      "net_protein_grams": null,
-      "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-thor-240-capsulas?_pos=6&_psq=eaa&_psid=492871d0b&_ss=e",
-      "available": true,
-      "value_score": 0,
-      "verdict": {
-        "status": "SIN_DATOS",
-        "badge": "⚠️ Sin peso claro",
-        "badge_color": "gray",
-        "action": "Verificar ficha",
-        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
-        "value_score": 0,
-        "trust": {
-          "tier": "Tier C",
-          "brand_name": "Marca No Auditada",
-          "trust_score": 55,
-          "certifications": [
-            "Sin sellos auditados"
-          ],
-          "spiking_risk": "Medio / Alto",
-          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier C",
-        "brand_name": "Marca No Auditada",
-        "trust_score": 55,
-        "certifications": [
-          "Sin sellos auditados"
-        ],
-        "spiking_risk": "Medio / Alto",
-        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-      },
-      "price_change": {
-        "initial_price": 30990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
-      "source": "Winkler Nutrition",
       "title": "Aminoácido L-Glutamina 300 g",
       "price": 21990.0,
       "original_price": null,
@@ -15872,7 +17354,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-glutamina-300-grs?_pos=7&_psq=eaa&_psid=492871d0b&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-glutamina-300-grs?_pos=6&_psq=eaa&_psid=b34e61ae5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15912,6 +17394,54 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "Winkler Nutrition",
+      "title": "THOR L-Arginina 240 cápsulas- 60 porciones",
+      "price": 30990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-thor-240-capsulas?_pos=7&_psq=eaa&_psid=b34e61ae5&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 30990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Winkler Nutrition",
       "title": "Aminoácido L-Citrulina 300 g",
       "price": 39990.0,
       "original_price": null,
@@ -15920,7 +17450,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-citrulina-300-grs?_pos=8&_psq=eaa&_psid=492871d0b&_ss=e",
+      "permalink": "https://winklernutrition.cl/products/aminoacidos-l-citrulina-300-grs?_pos=8&_psq=eaa&_psid=b34e61ae5&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -15953,60 +17483,6 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 39990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
-      "source": "Winkler Nutrition",
-      "title": "Gel Energético Sabor Limón con Aminoácidos BCAA y Magnesio",
-      "price": 1990.0,
-      "original_price": null,
-      "discount_pct": 0.0,
-      "category": "default",
-      "weight_grams": null,
-      "net_protein_grams": null,
-      "cost_per_gram_clp": null,
-      "permalink": "https://winklernutrition.cl/products/gel-energetico-bcaas-30-grs?_pos=9&_psq=eaa&_psid=492871d0b&_ss=e",
-      "available": true,
-      "value_score": 0,
-      "verdict": {
-        "status": "SIN_DATOS",
-        "badge": "⚠️ Sin peso claro",
-        "badge_color": "gray",
-        "action": "Verificar ficha",
-        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
-        "value_score": 0,
-        "trust": {
-          "tier": "Tier S",
-          "brand_name": "Optimum Nutrition (ON)",
-          "trust_score": 98,
-          "certifications": [
-            "Informed-Choice",
-            "NSF for Sport",
-            "Labdoor Score A+",
-            "Glanbia QA"
-          ],
-          "spiking_risk": "Nulo",
-          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier S",
-        "brand_name": "Optimum Nutrition (ON)",
-        "trust_score": 98,
-        "certifications": [
-          "Informed-Choice",
-          "NSF for Sport",
-          "Labdoor Score A+",
-          "Glanbia QA"
-        ],
-        "spiking_risk": "Nulo",
-        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
-      },
-      "price_change": {
-        "initial_price": 1990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -17009,54 +18485,6 @@ window.CYBER_DEALS_DATA = {
       }
     },
     {
-      "source": "T4T",
-      "title": "100% GLUTAMINA Platinum - 300 grs / 60 servicios, unflavored",
-      "price": 22990.0,
-      "original_price": 25990.0,
-      "discount_pct": 11.5,
-      "category": "default",
-      "weight_grams": null,
-      "net_protein_grams": null,
-      "cost_per_gram_clp": null,
-      "permalink": "https://t4t.cl/products/100-glutamina-platinum-300-grs-60-servicios-unflavored-1?_pos=8&_psq=eaa&_psid=0f8e31778&_ss=e",
-      "available": true,
-      "value_score": 0,
-      "verdict": {
-        "status": "SIN_DATOS",
-        "badge": "⚠️ Sin peso claro",
-        "badge_color": "gray",
-        "action": "Verificar ficha",
-        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
-        "value_score": 0,
-        "trust": {
-          "tier": "Tier C",
-          "brand_name": "Marca No Auditada",
-          "trust_score": 55,
-          "certifications": [
-            "Sin sellos auditados"
-          ],
-          "spiking_risk": "Medio / Alto",
-          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier C",
-        "brand_name": "Marca No Auditada",
-        "trust_score": 55,
-        "certifications": [
-          "Sin sellos auditados"
-        ],
-        "spiking_risk": "Medio / Alto",
-        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-      },
-      "price_change": {
-        "initial_price": 22990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
       "source": "MixGreen",
       "title": "Proteina Whey, Sabor Vainilla, 10 sachets",
       "price": 18700.0,
@@ -17066,7 +18494,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-vainilla-10-sachets-nine9-brands?_pos=4&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-vainilla-10-sachets-nine9-brands?_pos=4&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17114,7 +18542,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-sabor-vainilla-10-sachet-nine9-brands?_pos=10&_psq=whey&_psid=29c090a63&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-plant-based-sabor-vainilla-10-sachet-nine9-brands?_pos=10&_psq=whey&_psid=3b2b2bb79&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17162,7 +18590,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/mantequilla-clarificada-ghee-sin-gluten-sin-lactosa-450-cc?_pos=5&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/mantequilla-clarificada-ghee-sin-gluten-sin-lactosa-450-cc?_pos=5&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17202,6 +18630,54 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "MixGreen",
+      "title": "Ghee Mantequilla Clarificada, 210ml",
+      "price": 6790.0,
+      "original_price": 6890.0,
+      "discount_pct": 1.5,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://www.mixgreen.cl/products/ghee-mantequilla-clarificada-210ml-manare?_pos=9&_psq=caseina&_psid=1bc49e81b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 6790.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "MixGreen",
       "title": "Probiotix High Potency, 30 caps",
       "price": 22990.0,
       "original_price": 28900.0,
@@ -17210,7 +18686,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/probiotix-high-potency-30-caps?_pos=9&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/probiotix-high-potency-30-caps?_pos=10&_psq=caseina&_psid=1bc49e81b&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17258,7 +18734,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-cacao-10-sachets-nine9-brands?_pos=10&_psq=caseina&_psid=ad5335ecf&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/proteina-whey-sabor-cacao-10-sachets-nine9-brands?_pos=10&_psq=casein&_psid=a14038a16&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17306,7 +18782,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/mct-gold-energia-1000-ml-ultimate-nutrition?_pos=1&_psq=gold+standard&_psid=5c2eaebda&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/mct-gold-energia-1000-ml-ultimate-nutrition?_pos=1&_psq=gold+standard&_psid=8d5b9a5fa&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17346,54 +18822,6 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "MixGreen",
-      "title": "BCAA 1000, Aminoacidos, 200 caps VENCE: 27/2/2027",
-      "price": 29400.0,
-      "original_price": 35490.0,
-      "discount_pct": 17.2,
-      "category": "default",
-      "weight_grams": null,
-      "net_protein_grams": null,
-      "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/bcaa-1000-aminoacidos-200-caps-optimum-nutrition?_pos=5&_psq=gold+standard&_psid=5c2eaebda&_ss=e",
-      "available": true,
-      "value_score": 0,
-      "verdict": {
-        "status": "SIN_DATOS",
-        "badge": "⚠️ Sin peso claro",
-        "badge_color": "gray",
-        "action": "Verificar ficha",
-        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
-        "value_score": 0,
-        "trust": {
-          "tier": "Tier C",
-          "brand_name": "Marca No Auditada",
-          "trust_score": 55,
-          "certifications": [
-            "Sin sellos auditados"
-          ],
-          "spiking_risk": "Medio / Alto",
-          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier C",
-        "brand_name": "Marca No Auditada",
-        "trust_score": 55,
-        "certifications": [
-          "Sin sellos auditados"
-        ],
-        "spiking_risk": "Medio / Alto",
-        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-      },
-      "price_change": {
-        "initial_price": 29400.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
-      "source": "MixGreen",
       "title": "Polen, 100 g",
       "price": 4200.0,
       "original_price": 4590.0,
@@ -17402,7 +18830,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/10072-polen-100-g-bees-and-health?_pos=2&_psq=iso+100&_psid=ebee60a8a&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/10072-polen-100-g-bees-and-health?_pos=2&_psq=iso+100&_psid=244f3d894&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17450,7 +18878,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/10058-proteina-canamo-en-polvo-hemp-protein-100-organico-200-g-aquasolar?_pos=3&_psq=iso+100&_psid=ebee60a8a&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/10058-proteina-canamo-en-polvo-hemp-protein-100-organico-200-g-aquasolar?_pos=3&_psq=iso+100&_psid=244f3d894&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17498,7 +18926,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/ashwagandha-releaf-100-caps?_pos=7&_psq=iso+100&_psid=ebee60a8a&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/ashwagandha-releaf-100-caps?_pos=7&_psq=iso+100&_psid=244f3d894&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17546,7 +18974,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/11772-jugo-manzana-1000-cc-ama-time?_pos=8&_psq=iso+100&_psid=ebee60a8a&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/11772-jugo-manzana-1000-cc-ama-time?_pos=8&_psq=iso+100&_psid=244f3d894&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17594,7 +19022,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/omega-3-100-softgel-scitec-nutrition?_pos=9&_psq=iso+100&_psid=ebee60a8a&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/omega-3-100-softgel-scitec-nutrition?_pos=9&_psq=iso+100&_psid=244f3d894&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17642,7 +19070,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/omega-3-mini-fish-oil-1340mg-100-minisoftgel-natures-truth?_pos=10&_psq=iso+100&_psid=ebee60a8a&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/omega-3-mini-fish-oil-1340mg-100-minisoftgel-natures-truth?_pos=10&_psq=iso+100&_psid=244f3d894&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17690,7 +19118,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/grunt-eaas-sabor-cherry-lime-291-grs-redcon1?_pos=1&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/grunt-eaas-sabor-cherry-lime-291-grs-redcon1?_pos=1&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17738,7 +19166,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/bcaa-eas-180-caps?_pos=2&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/bcaa-eas-180-caps?_pos=2&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17786,7 +19214,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/l-glutamina-sport-300-grs-60-porciones-fnl?_pos=5&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/l-glutamina-sport-300-grs-60-porciones-fnl?_pos=5&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17826,15 +19254,15 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "MixGreen",
-      "title": "Omega UP Ultra Pure, 150 caps Newscience",
-      "price": 26450.0,
-      "original_price": 35990.0,
-      "discount_pct": 26.5,
+      "title": "Espesante De Alimentos, Sabor Neutro, 300 g",
+      "price": 6990.0,
+      "original_price": 6990.0,
+      "discount_pct": 0.0,
       "category": "default",
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/omega-up-ultra-pure-150-caps-newscience?_pos=7&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/espesante-de-alimentos-sabor-neutro-300-g?_pos=6&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17866,7 +19294,7 @@ window.CYBER_DEALS_DATA = {
         "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
       },
       "price_change": {
-        "initial_price": 26450.0,
+        "initial_price": 6990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
@@ -17882,7 +19310,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://www.mixgreen.cl/products/l-arginina-aminoacido-500mg?_pos=10&_psq=eaa&_psid=bdd6ee418&_ss=e",
+      "permalink": "https://www.mixgreen.cl/products/l-arginina-aminoacido-500mg?_pos=8&_psq=eaa&_psid=70925444d&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -17922,54 +19350,6 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "GlobalNutrition",
-      "title": "ProSupps Premium Whey Protein | 63 Servicios · 24g Proteína · 11g EAA · 5g BCAA · Sin Azúcar",
-      "price": 64990.0,
-      "original_price": 70990.0,
-      "discount_pct": 8.5,
-      "category": "eaa",
-      "weight_grams": null,
-      "net_protein_grams": null,
-      "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/prosupps-premium-whey-protein-63-servicios?_pos=6&_psq=caseina&_psid=f44519e33&_ss=e",
-      "available": true,
-      "value_score": 0,
-      "verdict": {
-        "status": "SIN_DATOS",
-        "badge": "⚠️ Sin peso claro",
-        "badge_color": "gray",
-        "action": "Verificar ficha",
-        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
-        "value_score": 0,
-        "trust": {
-          "tier": "Tier C",
-          "brand_name": "Marca No Auditada",
-          "trust_score": 55,
-          "certifications": [
-            "Sin sellos auditados"
-          ],
-          "spiking_risk": "Medio / Alto",
-          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-        }
-      },
-      "brand_trust": {
-        "tier": "Tier C",
-        "brand_name": "Marca No Auditada",
-        "trust_score": 55,
-        "certifications": [
-          "Sin sellos auditados"
-        ],
-        "spiking_risk": "Medio / Alto",
-        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
-      },
-      "price_change": {
-        "initial_price": 64990.0,
-        "diff_clp": 0.0,
-        "diff_pct": 0.0,
-        "status": "IGUAL"
-      }
-    },
-    {
-      "source": "GlobalNutrition",
       "title": "Swanson N-Zimes Dairy 90 Cápsulas Vegetales | Enzimas Digestivas",
       "price": 34990.0,
       "original_price": 38990.0,
@@ -17978,7 +19358,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/swanson-n-zimes-dairy-90-capsulas-vegetales?_pos=10&_psq=caseina&_psid=f44519e33&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/swanson-n-zimes-dairy-90-capsulas-vegetales?_pos=8&_psq=caseina&_psid=934c4a824&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -18032,7 +19412,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/4active-100-isolate-protein-30-servicios-proteina-aislada-24g-de-proteina-5g-bcaa-y-bajo-en-azucar?_pos=1&_psq=isolate&_psid=25175a66d&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/4active-100-isolate-protein-30-servicios-proteina-aislada-24g-de-proteina-5g-bcaa-y-bajo-en-azucar?_pos=2&_psq=isolate&_psid=565308b70&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -18080,7 +19460,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/prosupps-hydro-bcaa-plus-essentials-30-servicios?_pos=1&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/prosupps-hydro-bcaa-plus-essentials-30-servicios?_pos=1&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -18128,7 +19508,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/swanson-essential-amino-acid-complex-pharmaceutical-grade-60-veg-capsulas-aminoacidos-esenciales?_pos=5&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/swanson-essential-amino-acid-complex-pharmaceutical-grade-60-veg-capsulas-aminoacidos-esenciales?_pos=4&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -18174,6 +19554,54 @@ window.CYBER_DEALS_DATA = {
     },
     {
       "source": "GlobalNutrition",
+      "title": "ProSupps Premium Whey Protein | 63 Servicios · 24g Proteína · 11g EAA · 5g BCAA · Sin Azúcar",
+      "price": 64990.0,
+      "original_price": 70990.0,
+      "discount_pct": 8.5,
+      "category": "eaa",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://globalnutrition.cl/products/prosupps-premium-whey-protein-63-servicios?_pos=6&_psq=eaa&_psid=6f9fda96f&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 64990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "GlobalNutrition",
       "title": "Swanson BCAA + Vitamina B6 Aminoácidos Ramificados | 90 Cápsulas · Recuperación",
       "price": 26990.0,
       "original_price": null,
@@ -18182,7 +19610,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/swanson-bcaa-vitamina-b6-aminoacidos-ramificados-90-capsulas?_pos=8&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/swanson-bcaa-vitamina-b6-aminoacidos-ramificados-90-capsulas?_pos=8&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -18236,7 +19664,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/ps-hydro-bcaa-plus-essentials-90-servicios?_pos=9&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/ps-hydro-bcaa-plus-essentials-90-servicios?_pos=9&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -18284,7 +19712,7 @@ window.CYBER_DEALS_DATA = {
       "weight_grams": null,
       "net_protein_grams": null,
       "cost_per_gram_clp": null,
-      "permalink": "https://globalnutrition.cl/products/biotechusa-recovery-gel-40-g-gel-de-recuperacion-muscular-con-bcaa-y-magnesio?_pos=10&_psq=eaa&_psid=6ceddffae&_ss=e",
+      "permalink": "https://globalnutrition.cl/products/biotechusa-recovery-gel-40-g-gel-de-recuperacion-muscular-con-bcaa-y-magnesio?_pos=10&_psq=eaa&_psid=6f9fda96f&_ss=e",
       "available": true,
       "value_score": 0,
       "verdict": {
@@ -19713,6 +21141,968 @@ window.CYBER_DEALS_DATA = {
       },
       "price_change": {
         "initial_price": 2190.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "GOLD STANDARD 310 GR OPTIMUM NUTRITION",
+      "price": 24990.0,
+      "original_price": 29990.0,
+      "discount_pct": 16.7,
+      "category": "whey",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://onenutrition.cl/products/gold-standard-310-gr-optimum-nutrition?_pos=2&_psq=gold+standard&_psid=16e265344&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 24990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "ISO 100 CLEAR DYMATIZE",
+      "price": 54990.0,
+      "original_price": 56990.0,
+      "discount_pct": 3.5,
+      "category": "isolate",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://onenutrition.cl/products/iso-100-clear-symatize?_pos=8&_psq=gold+standard&_psid=16e265344&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Dymatize",
+          "trust_score": 97,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Dymatize",
+        "trust_score": 97,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+      },
+      "price_change": {
+        "initial_price": 54990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "Amino 2222, Aminoácidos (160 Tabs) - Original",
+      "price": 29990.0,
+      "original_price": 32990.0,
+      "discount_pct": 9.1,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://onenutrition.cl/products/amino-2222-on-s-101-005-320t-0?_pos=2&_psq=eaa&_psid=60fa4ceb6&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 29990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "Beta Alanina (205 Gr) USN",
+      "price": 9990.0,
+      "original_price": 14990.0,
+      "discount_pct": 33.4,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://onenutrition.cl/products/beta-alanina-205-gr-usn?_pos=7&_psq=eaa&_psid=60fa4ceb6&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 9990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "Platinium 100% Glutamine (300 Gr) Muscletech",
+      "price": 21990.0,
+      "original_price": 24990.0,
+      "discount_pct": 12.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://onenutrition.cl/products/platinium-100-glutamine-muscletech-s-104-017-302g-0?_pos=8&_psq=eaa&_psid=60fa4ceb6&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 21990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "OneNutrition",
+      "title": "Citrulina (180 Gr) Dragon Pharma",
+      "price": 29990.0,
+      "original_price": 39990.0,
+      "discount_pct": 25.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://onenutrition.cl/products/citrulina-300-gr-dragon-pharma?_pos=10&_psq=eaa&_psid=60fa4ceb6&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 29990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "ISO 100 Dymatize Proteína Hidrolizada y Aislada",
+      "price": 138990.0,
+      "original_price": 179990.0,
+      "discount_pct": 22.8,
+      "category": "isolate",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/dymatize-iso100?_pos=1&_psq=whey&_psid=23d8e41e7&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Dymatize",
+          "trust_score": 97,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Dymatize",
+        "trust_score": 97,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+      },
+      "price_change": {
+        "initial_price": 138990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Pack Gold Standard",
+      "price": 126990.0,
+      "original_price": 170990.0,
+      "discount_pct": 25.7,
+      "category": "whey",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/pack-gold-standard-proteina-5lb-creatina-300g-on?_pos=4&_psq=gold+standard&_psid=15b3175c8&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 126990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Pack Gold Standard 2.0 Creapure ON",
+      "price": 128990.0,
+      "original_price": 164990.0,
+      "discount_pct": 21.8,
+      "category": "whey",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/pack-gold-standard-2-0-creapure-on?_pos=6&_psq=gold+standard&_psid=15b3175c8&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 128990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Pack ISO100",
+      "price": 147990.0,
+      "original_price": 218990.0,
+      "discount_pct": 32.4,
+      "category": "isolate",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/pack-2025?_pos=10&_psq=isolate&_psid=18abc2296&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Dymatize",
+          "trust_score": 97,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Dymatize",
+        "trust_score": 97,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+      },
+      "price_change": {
+        "initial_price": 147990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Pack ISO 100 fit",
+      "price": 154990.0,
+      "original_price": 218990.0,
+      "discount_pct": 29.2,
+      "category": "isolate",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/pack-iso100-5lb-lipo6-black-ultra-shaker?_pos=6&_psq=iso+100&_psid=23d540121&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Dymatize",
+          "trust_score": 97,
+          "certifications": [
+            "Informed-Choice",
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Dymatize",
+        "trust_score": 97,
+        "certifications": [
+          "Informed-Choice",
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Líder en aislamiento (ISO 100) y caseína micelar con trazabilidad de lotes certificada."
+      },
+      "price_change": {
+        "initial_price": 154990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "EAA + Hidratación 30 servicios Aminoácidos -Nutrex",
+      "price": 34990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "eaa",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/eaa-hidratacion-30-servicios?_pos=1&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier B",
+          "brand_name": "Nutrex Research",
+          "trust_score": 77,
+          "certifications": [
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Bajo",
+          "notes": "Marca consolidada estadounidense con presencia global y estándares cGMP."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier B",
+        "brand_name": "Nutrex Research",
+        "trust_score": 77,
+        "certifications": [
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Bajo",
+        "notes": "Marca consolidada estadounidense con presencia global y estándares cGMP."
+      },
+      "price_change": {
+        "initial_price": 34990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Amino 2222 - Original 160 tabletas",
+      "price": 34990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/amino-2222-original-160-tabletas?_pos=2&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 34990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "BCAA 6000 Recovery Aminoácidos Nutrex",
+      "price": 22990.0,
+      "original_price": 24990.0,
+      "discount_pct": 8.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/bcaa-6000-recovery-nutrex?_pos=5&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier B",
+          "brand_name": "Nutrex Research",
+          "trust_score": 77,
+          "certifications": [
+            "cGMP Certified (USA)"
+          ],
+          "spiking_risk": "Bajo",
+          "notes": "Marca consolidada estadounidense con presencia global y estándares cGMP."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier B",
+        "brand_name": "Nutrex Research",
+        "trust_score": 77,
+        "certifications": [
+          "cGMP Certified (USA)"
+        ],
+        "spiking_risk": "Bajo",
+        "notes": "Marca consolidada estadounidense con presencia global y estándares cGMP."
+      },
+      "price_change": {
+        "initial_price": 22990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "L-Triptófano 500 mg Swanson 60 cápsulas",
+      "price": 19490.0,
+      "original_price": 24990.0,
+      "discount_pct": 22.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/l-tryptophan-500-mg-swanson?_pos=6&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 19490.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "BCAA Polvo, Aminoácidos (228 gr)",
+      "price": 31990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/bcaa-powder-12-000-228g?_pos=7&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 31990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "BCAA Revolution 12:1:1 (30 servicios)",
+      "price": 24990.0,
+      "original_price": 34990.0,
+      "discount_pct": 28.6,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/bcaa-revolution-landerfit-30-servicios?_pos=8&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 24990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "BCAA 1000 ON 200 caps",
+      "price": 35990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/bcaa-1000-on-200-caps?_pos=9&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier S",
+          "brand_name": "Optimum Nutrition (ON)",
+          "trust_score": 98,
+          "certifications": [
+            "Informed-Choice",
+            "NSF for Sport",
+            "Labdoor Score A+",
+            "Glanbia QA"
+          ],
+          "spiking_risk": "Nulo",
+          "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier S",
+        "brand_name": "Optimum Nutrition (ON)",
+        "trust_score": 98,
+        "certifications": [
+          "Informed-Choice",
+          "NSF for Sport",
+          "Labdoor Score A+",
+          "Glanbia QA"
+        ],
+        "spiking_risk": "Nulo",
+        "notes": "Estándar de oro mundial. Control directo de materia prima láctea (Glanbia). Cero amino spiking."
+      },
+      "price_change": {
+        "initial_price": 35990.0,
+        "diff_clp": 0.0,
+        "diff_pct": 0.0,
+        "status": "IGUAL"
+      }
+    },
+    {
+      "source": "Byon",
+      "title": "Amino 2222 - Original 320 tabletas",
+      "price": 46990.0,
+      "original_price": null,
+      "discount_pct": 0.0,
+      "category": "default",
+      "weight_grams": null,
+      "net_protein_grams": null,
+      "cost_per_gram_clp": null,
+      "permalink": "https://byon.cl/products/aminoacidos-amino-2222-tabletas?_pos=10&_psq=eaa&_psid=c887ee40b&_ss=e",
+      "available": true,
+      "value_score": 0,
+      "verdict": {
+        "status": "SIN_DATOS",
+        "badge": "⚠️ Sin peso claro",
+        "badge_color": "gray",
+        "action": "Verificar ficha",
+        "reason": "No fue posible determinar el peso neto en polvo de forma confiable.",
+        "value_score": 0,
+        "trust": {
+          "tier": "Tier C",
+          "brand_name": "Marca No Auditada",
+          "trust_score": 55,
+          "certifications": [
+            "Sin sellos auditados"
+          ],
+          "spiking_risk": "Medio / Alto",
+          "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+        }
+      },
+      "brand_trust": {
+        "tier": "Tier C",
+        "brand_name": "Marca No Auditada",
+        "trust_score": 55,
+        "certifications": [
+          "Sin sellos auditados"
+        ],
+        "spiking_risk": "Medio / Alto",
+        "notes": "No se encontraron certificados de laboratorios independientes para esta marca."
+      },
+      "price_change": {
+        "initial_price": 46990.0,
         "diff_clp": 0.0,
         "diff_pct": 0.0,
         "status": "IGUAL"
